@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <title>StartMap</title>
+  <circle cx="50" cy="50" r="47" fill="#fff"/>
+  <g stroke-width="14" stroke-linecap="round">
+    <path d="M55.56 18.49A32 32 0 0 1 81.51 44.44" stroke="#ea5356"/>
+    <path d="M81.51 55.56A32 32 0 0 1 55.56 81.51" stroke="#29af78"/>
+    <path d="M44.44 81.51A32 32 0 0 1 18.49 55.56" stroke="#f8c844"/>
+    <path d="M18.49 44.44A32 32 0 0 1 44.44 18.49" stroke="#3288df"/>
+  </g>
+  <circle cx="50" cy="50" r="16" fill="#226a91"/>
+  <path d="m50 37 3.6 9.4L63 50l-9.4 3.6L50 63l-3.6-9.4L37 50l9.4-3.6Z" fill="#fff"/>
+</svg>

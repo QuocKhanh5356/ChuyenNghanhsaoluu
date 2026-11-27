@@ -1,0 +1,43 @@
+.cp-shell[data-page="auth"] { background-color: #f4f7f5; background-image: url('../../public/auth-map-lines.svg'), radial-gradient(ellipse at 8% 15%, #dceee580, transparent 48%), radial-gradient(ellipse at 95% 90%, #d7e9df70, transparent 45%); background-size: cover; background-attachment: fixed; }
+.cp-auth-stage { min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 40px 24px; }
+.cp-auth-modern { width: 100%; max-width: 920px; grid-template-columns: .95fr 1fr; margin: 0 auto; border-radius: 18px; box-shadow: 0 18px 55px #193d2610; }
+.cp-shell[data-page="auth"] #main-content.cp-auth-modern { padding-top: 0; }
+.cp-auth-modern .cp-auth-intro { position: relative; isolation: isolate; min-height: 420px; padding: 0; overflow: hidden; background: #e8f0eb; }
+.cp-auth-modern .cp-auth-map-art { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 53% center; }
+.cp-auth-modern .cp-auth-intro::after { content: ''; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent, #092b20b8); z-index: 1; pointer-events: none; }
+.cp-auth-photo-caption { position: relative; z-index: 2; display: flex; align-items: center; gap: 10px; margin: auto 24px 24px; color: #fff; font-size: 19px; font-weight: 700; }
+.cp-auth-photo-caption > img { border-radius: 9px; }
+.cp-auth-photo-caption small { display: block; font-size: 11px; font-weight: 400; margin-top: 2px; color: #edf5ef; }
+.cp-auth-modern .cp-auth-card { padding: 36px; display: flex; flex-direction: column; justify-content: center; }
+.cp-auth-modern .cp-auth-card h2 { margin: 0 0 26px; font-size: 27px; font-weight: 700; letter-spacing: -.7px; }
+.cp-auth-modern .cp-auth-description { font-size: 12px; margin: -12px 0 24px; color: #728478; }
+.cp-auth-modern .cp-auth-field { margin-bottom: 16px; }
+.cp-auth-modern .cp-auth-field label { font-size: 12px; color: #3b5a48; margin-bottom: 7px; }
+.cp-auth-modern .cp-auth-field input { min-height: 44px; background-color: #fbfdfb; font-size: 14px; border-radius: 8px; padding-block: 10px; }
+.cp-auth-input { position: relative; }
+.cp-auth-modern .cp-auth-input input,.cp-auth-modern .cp-password-field input { padding-left: 42px; }
+.cp-auth-input-icon { position: absolute; left: 13px; top: 22px; transform: translateY(-50%); width: 18px; height: 18px; fill: none; stroke: #527b69; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; z-index: 1; pointer-events: none; }
+.cp-auth-input:focus-within .cp-auth-input-icon,.cp-password-field:focus-within .cp-auth-input-icon { stroke: #13795f; }
+.cp-auth-modern .cp-password-toggle { font-size: 12px; }
+.cp-auth-modern .cp-auth-submit { min-height: 44px; margin-top: 5px; border-radius: 8px; font-size: 13px; }
+.cp-auth-modern .cp-auth-switch { padding-top: 20px; margin-top: 22px; border-top: 1px solid #e7ede8; font-size: 12px; }
+.cp-auth-modern .cp-auth-switch a { text-decoration: none; }
+.cp-auth-modern .cp-form-errors { border: 1px solid #efd1ca; border-radius: 8px; background: #fff6f3; color: #a64d3d; font-size: 12px; }
+.cp-auth-modern .cp-form-errors:focus { outline: 2px solid #d79a89; outline-offset: 2px; }
+.cp-auth-modern .cp-auth-field input[aria-invalid=true] { background-color: #fffafa; border-color: #ca8477; }
+.cp-auth-forgot { display: block; margin: -2px 0 14px; text-align: right; color: #147960; font-size: 12px; text-decoration: none; }
+.cp-auth-forgot:hover, .cp-auth-modern .cp-auth-switch a:hover { text-decoration: underline; }
+.cp-auth-modern .cp-auth-mail-note { margin-top: 17px; color: #8c7c57; }
+.cp-auth-modern.cp-auth-register .cp-auth-card { padding-block: 30px; }
+.cp-auth-register .cp-auth-field { margin-bottom: 13px; }
+@media(max-width: 850px) { .cp-auth-modern .cp-auth-card { padding: 28px; } }
+@media(max-width: 700px) {
+    .cp-auth-stage { min-height: calc(100svh - 64px); padding: 68px 14px 24px; }
+    .cp-auth-modern { grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 440px; margin-block: 0; }
+    .cp-auth-modern .cp-auth-intro { min-height: 150px; height: 150px; }
+    .cp-auth-modern .cp-auth-map-art { object-position: center 50%; }
+    .cp-auth-photo-caption { margin: auto 20px 16px; font-size: 17px; }
+    .cp-auth-modern .cp-auth-card,.cp-auth-modern.cp-auth-register .cp-auth-card { padding: 25px 24px; }
+    .cp-auth-modern .cp-auth-card h2 { font-size: 25px; margin-bottom: 24px; }
+    .cp-auth-modern .cp-auth-field input { font-size: 16px; }
+}

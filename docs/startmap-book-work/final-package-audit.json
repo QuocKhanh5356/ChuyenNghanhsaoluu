@@ -1,0 +1,20 @@
+{
+  "reference_unchanged": true,
+  "preserved_parts": [
+    "word/media/image1.jpeg",
+    "word/theme/theme1.xml",
+    "word/fontTable.xml",
+    "word/numbering.xml",
+    "word/footnotes.xml",
+    "word/endnotes.xml",
+    "word/webSettings.xml"
+  ],
+  "sections": 3,
+  "figures": 17,
+  "captions_expected": 17,
+  "tables_expected": 21,
+  "tables_total_with_cover_and_usecases": 31,
+  "bytes": 2740261,
+  "sha256": "97adabfae53674a2773090c657883bf113259f0afe7fda6be46ed8125cdf4614",
+  "field_cache": "Updated in Microsoft Word; automatic reflow on open disabled; fields remain editable."
+}

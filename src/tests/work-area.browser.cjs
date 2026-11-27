@@ -1,0 +1,78 @@
+const {chromium} = require(process.env.STARTMAP_PLAYWRIGHT);
+const assert = require('node:assert/strict');
+
+(async () => {
+    const browser = await chromium.launch({headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+    try {
+        const page = await browser.newPage({viewport: {width: 1440, height: 960}});
+        page.setDefaultTimeout(15000);
+        const errors = [];
+        page.on('pageerror', error => errors.push(error.message));
+        const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('startmap.work-area.v1')));
+        await page.goto('http://127.0.0.1:8080/', {waitUntil: 'domcontentloaded'});
+        await page.locator('.cp-work-area-toggle').waitFor();
+        assert.equal(await page.locator('.cp-area-boundary').count(), 0);
+        await page.locator('#open-results').click();
+        const destination = await page.locator('#direction-destination').inputValue();
+        await page.locator('.cp-work-area-toggle').click();
+        await page.locator('#map').click({position: {x: 850, y: 420}});
+        assert.equal(await page.locator('.cp-work-area-center').count(), 1);
+        assert.equal(await page.locator('.cp-work-area-circle').count(), 1);
+        assert.equal((await stored()).radius, 1000);
+        assert.equal(await page.locator('#direction-destination').inputValue(), destination);
+        await page.locator('[data-area-increase]').click();
+        assert.equal((await stored()).radius, 1250);
+        await page.locator('[data-area-decrease]').click();
+        assert.equal((await stored()).radius, 1000);
+        const selected = await stored();
+        await page.locator('[data-area-visibility]').click();
+        assert.equal(await page.locator('.cp-work-area-circle').count(), 0);
+        assert.equal(await page.locator('.cp-work-area-center').count(), 0);
+        assert.deepEqual(await stored(), {...selected, visible: false});
+        await page.reload({waitUntil: 'domcontentloaded'});
+        await page.locator('.cp-work-area-toggle').click();
+        assert.equal(await page.locator('.cp-work-area-circle').count(), 0);
+        assert.equal(await page.locator('[data-area-visibility]').textContent(), 'Hiện lại vùng');
+        await page.locator('[data-area-visibility]').click();
+        assert.equal(await page.locator('.cp-work-area-circle').count(), 1);
+        assert.deepEqual(await stored(), selected);
+        await page.locator('[data-area-close]').click();
+        assert.equal(await page.locator('#work-area-panel').isVisible(), false);
+        const before = await stored();
+        const point = await page.locator('.cp-work-area-center').boundingBox();
+        await page.mouse.move(point.x + point.width / 2, point.y + point.height / 2);
+        await page.mouse.down();
+        await page.mouse.move(point.x + 85, point.y + 50, {steps: 8});
+        await page.mouse.up();
+        await page.waitForFunction(previous => {
+            const now = JSON.parse(localStorage.getItem('startmap.work-area.v1'));
+            return now.lat !== previous.lat || now.lng !== previous.lng;
+        }, before);
+        const moved = await stored();
+        await page.reload({waitUntil: 'domcontentloaded'});
+        await page.locator('.cp-work-area-center').waitFor();
+        assert.deepEqual(await stored(), moved);
+        await page.locator('.cp-work-area-toggle').click();
+        await page.locator('[data-area-center]').click();
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('#map').evaluate(element => element.classList.contains('is-selecting-work-area')), false);
+        await page.setViewportSize({width: 390, height: 900});
+        await page.locator('.cp-work-area-toggle').click();
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+        await page.screenshot({path: 'storage/app/work-area-mobile.png'});
+        await page.locator('[data-area-clear]').click();
+        assert.equal(await page.locator('.cp-work-area-center').count(), 0);
+        assert.equal(await stored(), null);
+        await page.reload({waitUntil: 'domcontentloaded'});
+        await page.locator('.cp-work-area-toggle').waitFor();
+        assert.equal(await page.locator('.cp-work-area-circle').count(), 0);
+        await page.locator('.cp-work-area-toggle').click();
+        await page.keyboard.press('Enter');
+        assert.equal(await page.locator('.cp-work-area-center').count(), 1);
+        await page.locator('[data-area-clear]').click();
+        assert.deepEqual(errors, []);
+        console.log('PASS: temporary hide/show preserves area across reload, choose center without routing, radius +/-, drag, persistence, Escape, mobile layout, clear.');
+    } finally {
+        await browser.close();
+    }
+})().catch(error => { console.error(error); process.exitCode = 1; });

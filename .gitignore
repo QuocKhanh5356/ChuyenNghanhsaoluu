@@ -1,0 +1,40 @@
+# Local credentials and runtime state
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.log
+**/.DS_Store
+**/Thumbs.db
+
+# Installed dependencies and generated files
+**/node_modules/
+**/vendor/
+src/public/build/
+src/public/hot
+src/public/storage
+src/storage/**
+!src/storage/**/
+!src/storage/**/.gitignore
+src/bootstrap/cache/**
+!src/bootstrap/cache/.gitignore
+**/.phpunit.result.cache
+**/.phpunit.cache/
+
+# Local database copies and archives
+**/*.sqlite
+**/*.sqlite3
+**/*.sql.gz
+**/*.zip
+**/*.rar
+**/backups/
+
+# Local tooling state
+**/.codex/
+**/.agents/
+**/.idea/
+**/.vscode/

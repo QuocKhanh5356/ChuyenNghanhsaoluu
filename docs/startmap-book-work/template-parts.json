@@ -1,0 +1,112 @@
+{
+  "sha256": "848d1192555d2a7ebdd7458f150c3767267d1858d2cd17095a8bb16b7f812e5d",
+  "sections": [
+    {
+      "page_width": 21.002625,
+      "page_height": 29.70388888888889,
+      "left_margin": 3.5013194444444444,
+      "right_margin": 2.00025,
+      "top_margin": 2.00025,
+      "bottom_margin": 2.00025,
+      "header_distance": 2.0108333333333333,
+      "footer_distance": 2.0108333333333333
+    },
+    {
+      "page_width": 21.002625,
+      "page_height": 29.70388888888889,
+      "left_margin": 3.5013194444444444,
+      "right_margin": 1.5010694444444443,
+      "top_margin": 2.00025,
+      "bottom_margin": 2.00025,
+      "header_distance": 2.00025,
+      "footer_distance": 2.00025
+    },
+    {
+      "page_width": 21.002625,
+      "page_height": 29.70388888888889,
+      "left_margin": 3.000375,
+      "right_margin": 2.00025,
+      "top_margin": 2.00025,
+      "bottom_margin": 2.00025,
+      "header_distance": 2.00025,
+      "footer_distance": 2.00025
+    }
+  ],
+  "styles": {
+    "Normal": {
+      "font": null,
+      "size": null,
+      "xml": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:default=\"1\" w:styleId=\"Normal\">\n  <w:name w:val=\"Normal\"/>\n  <w:qFormat/>\n  <w:rsid w:val=\"00127812\"/>\n</w:style>\n"
+    },
+    "Title": {
+      "font": "Times New Roman",
+      "size": 16.0,
+      "xml": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Title\">\n  <w:name w:val=\"Title\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:link w:val=\"TitleChar\"/>\n  <w:uiPriority w:val=\"10\"/>\n  <w:qFormat/>\n  <w:rsid w:val=\"005C2820\"/>\n  <w:pPr>\n    <w:spacing w:before=\"240\" w:after=\"60\" w:line=\"240\" w:lineRule=\"auto\"/>\n    <w:jc w:val=\"center\"/>\n    <w:outlineLvl w:val=\"0\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsia=\"Times New Roman\" w:hAnsi=\"Times New Roman\" w:cs=\"Times New Roman\"/>\n    <w:b/>\n    <w:bCs/>\n    <w:kern w:val=\"28\"/>\n    <w:sz w:val=\"32\"/>\n    <w:szCs w:val=\"32\"/>\n    <w:lang w:eastAsia=\"en-US\"/>\n  </w:rPr>\n</w:style>\n"
+    },
+    "Heading 1": {
+      "font": "Times New Roman",
+      "size": 14.0,
+      "xml": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading1\">\n  <w:name w:val=\"heading 1\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:link w:val=\"Heading1Char\"/>\n  <w:qFormat/>\n  <w:rsid w:val=\"00AF713E\"/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:numPr>\n      <w:numId w:val=\"1\"/>\n    </w:numPr>\n    <w:spacing w:before=\"120\" w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/>\n    <w:jc w:val=\"center\"/>\n    <w:outlineLvl w:val=\"0\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsi=\"Times New Roman\" w:cstheme=\"majorBidi\"/>\n    <w:b/>\n    <w:color w:val=\"000000\" w:themeColor=\"text1\"/>\n    <w:sz w:val=\"28\"/>\n    <w:szCs w:val=\"32\"/>\n  </w:rPr>\n</w:style>\n"
+    },
+    "Heading 2": {
+      "font": "Times New Roman",
+      "size": null,
+      "xml": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading2\">\n  <w:name w:val=\"heading 2\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:link w:val=\"Heading2Char\"/>\n  <w:unhideWhenUsed/>\n  <w:qFormat/>\n  <w:rsid w:val=\"00A812B9\"/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:numPr>\n      <w:ilvl w:val=\"1\"/>\n      <w:numId w:val=\"1\"/>\n    </w:numPr>\n    <w:spacing w:before=\"120\" w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/>\n    <w:outlineLvl w:val=\"1\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsi=\"Times New Roman\" w:cstheme=\"majorBidi\"/>\n    <w:b/>\n    <w:color w:val=\"000000\" w:themeColor=\"text1\"/>\n    <w:szCs w:val=\"26\"/>\n  </w:rPr>\n</w:style>\n"
+    },
+    "Heading 3": {
+      "font": "Times New Roman",
+      "size": null,
+      "xml": "<w:style xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" w:type=\"paragraph\" w:styleId=\"Heading3\">\n  <w:name w:val=\"heading 3\"/>\n  <w:basedOn w:val=\"Normal\"/>\n  <w:next w:val=\"Normal\"/>\n  <w:link w:val=\"Heading3Char\"/>\n  <w:uiPriority w:val=\"9\"/>\n  <w:unhideWhenUsed/>\n  <w:qFormat/>\n  <w:rsid w:val=\"002949C3\"/>\n  <w:pPr>\n    <w:keepNext/>\n    <w:keepLines/>\n    <w:numPr>\n      <w:ilvl w:val=\"2\"/>\n      <w:numId w:val=\"1\"/>\n    </w:numPr>\n    <w:spacing w:before=\"120\" w:after=\"120\" w:line=\"360\" w:lineRule=\"auto\"/>\n    <w:outlineLvl w:val=\"2\"/>\n  </w:pPr>\n  <w:rPr>\n    <w:rFonts w:ascii=\"Times New Roman\" w:eastAsiaTheme=\"majorEastAsia\" w:hAnsi=\"Times New Roman\" w:cstheme=\"majorBidi\"/>\n    <w:b/>\n    <w:color w:val=\"000000\" w:themeColor=\"text1\"/>\n    <w:szCs w:val=\"24\"/>\n  </w:rPr>\n</w:style>\n"
+    }
+  },
+  "parts": {
+    "word/document.xml": {
+      "size": 40420,
+      "sha256": "10e69fe5429f59cee5f9835e083c0cad621e8317987faab3d1487f1bd50e0c57"
+    },
+    "word/_rels/document.xml.rels": {
+      "size": 1619,
+      "sha256": "eef490ed1ef657523911383ecd22ad224da0bec88687ebba99870a42ba6c788d"
+    },
+    "word/footnotes.xml": {
+      "size": 3284,
+      "sha256": "94c201c2aabd9dfb31f1512d088d2977155129dffb7c024f23e70200174d985c"
+    },
+    "word/endnotes.xml": {
+      "size": 3278,
+      "sha256": "333d8638d6309fc7627d7cddc349021e9d69876aecf27f3e367d595b570f6d1e"
+    },
+    "word/footer1.xml": {
+      "size": 4565,
+      "sha256": "4356595e9bc273a73438069cc07ca8b5b3036a73bd1c6ba857787beb020f9c03"
+    },
+    "word/media/image1.jpeg": {
+      "size": 28263,
+      "sha256": "9298bce34cb011c2e37d03ad0ff94507757a8341a31620048b27d2bd8cd11efe"
+    },
+    "word/theme/theme1.xml": {
+      "size": 6795,
+      "sha256": "95e9db2278364c40d924d624dc9865105d277c22ddee7b3f459b069338b8c56a"
+    },
+    "word/settings.xml": {
+      "size": 38124,
+      "sha256": "fc803c8295616fd0b230ed623e02b00aa4db5d6a9f1dd131b836d13bcb96e1f0"
+    },
+    "word/numbering.xml": {
+      "size": 61232,
+      "sha256": "a46637638109642cd02a4f10db9f0b67badaef5994e69abe161a7cb34b5776af"
+    },
+    "word/styles.xml": {
+      "size": 83576,
+      "sha256": "d590ff322c656a22ab59ca4f13634b40ed8cfb92841f871972a17380c7d16cf4"
+    },
+    "word/webSettings.xml": {
+      "size": 106459,
+      "sha256": "94c7c009ceb03756ad637e4adb4dabbe7a5ef2a26215f575cf79e266e0b8a7fa"
+    },
+    "word/fontTable.xml": {
+      "size": 4498,
+      "sha256": "99786dcd971273bc15044ae108fb92692e58d3cb75e58416d9ae7f79935689c0"
+    }
+  }
+}

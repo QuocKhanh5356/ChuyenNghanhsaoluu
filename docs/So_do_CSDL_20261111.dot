@@ -1,0 +1,16 @@
+digraph ERD {
+  graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.55", ranksep="0.8"];
+  node [shape=plain, fontname="DejaVu Sans"];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#475569"];
+  users [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#CBD5E1"><TR><TD BGCOLOR="#E2E8F0"><B>users</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id</TD></TR><TR><TD ALIGN="LEFT">UQ email</TD></TR><TR><TD ALIGN="LEFT">role / is_active / auth_version</TD></TR></TABLE>>];
+  categories [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#CBD5E1"><TR><TD BGCOLOR="#E2E8F0"><B>categories</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id</TD></TR><TR><TD ALIGN="LEFT">UQ slug</TD></TR><TR><TD ALIGN="LEFT">name / is_active</TD></TR></TABLE>>];
+  places [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#CBD5E1"><TR><TD BGCOLOR="#E2E8F0"><B>places</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id</TD></TR><TR><TD PORT="cat" ALIGN="LEFT">FK category_id</TD></TR><TR><TD PORT="owner" ALIGN="LEFT">FK submitted_by</TD></TR><TR><TD PORT="reviewer" ALIGN="LEFT">FK reviewed_by (NULL)</TD></TR><TR><TD ALIGN="LEFT">name / address / lat / lng</TD></TR><TR><TD ALIGN="LEFT">status / is_public / deleted_at</TD></TR></TABLE>>];
+  images [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#CBD5E1"><TR><TD BGCOLOR="#E2E8F0"><B>place_images</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id</TD></TR><TR><TD PORT="place" ALIGN="LEFT">FK place_id</TD></TR><TR><TD ALIGN="LEFT">UQ path</TD></TR><TR><TD ALIGN="LEFT">UQ (place_id, sort_order)</TD></TR></TABLE>>];
+  logs [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#CBD5E1"><TR><TD BGCOLOR="#E2E8F0"><B>moderation_logs</B></TD></TR><TR><TD PORT="id" ALIGN="LEFT">PK id</TD></TR><TR><TD PORT="place" ALIGN="LEFT">FK place_id</TD></TR><TR><TD PORT="reviewer" ALIGN="LEFT">FK reviewed_by</TD></TR><TR><TD ALIGN="LEFT">decision / reason / created_at</TD></TR></TABLE>>];
+  categories:id -> places:cat [label="1 : N"];
+  users:id -> places:owner [label="1 : N submitted"];
+  users:id -> places:reviewer [label="1 : N reviewed", constraint=false];
+  places:id -> images:place [label="1 : N"];
+  places:id -> logs:place [label="1 : N"];
+  users:id -> logs:reviewer [label="1 : N", constraint=false];
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" fill="none">
+  <defs>
+    <pattern id="streets" width="480" height="400" patternUnits="userSpaceOnUse">
+      <g stroke="#c7dcd1" stroke-width="2" opacity=".45" stroke-linejoin="round">
+        <path d="M0 90 110 90 190 140 340 70 480 90M0 285 105 240 220 300 365 265 480 285"/>
+        <path d="M110 0 110 90 105 240 110 400M350 0 340 70 365 265 350 400"/>
+        <path d="m190 140 30 160M0 185l105-15 65 35M365 265l55-65 60 15" opacity=".6"/>
+      </g>
+      <path d="m110 90 80 50 30 160 145-35" stroke="#a9cdbb" stroke-width="2" stroke-dasharray="5 8" opacity=".5"/>
+      <g fill="#edf5ef" stroke="#abcaba" stroke-width="2" opacity=".65">
+        <circle cx="110" cy="90" r="6"/><circle cx="220" cy="300" r="6"/>
+      </g>
+    </pattern>
+  </defs>
+  <path d="M0 0h1440v1000H0z" fill="url(#streets)"/>
+</svg>

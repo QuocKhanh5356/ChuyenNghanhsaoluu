@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-12",
+  "base_url": "http://127.0.0.1:8080",
+  "places_total": 7,
+  "categories_total": 10,
+  "category_keyword_filter": true,
+  "pagination": true,
+  "detail_matches_list": true,
+  "empty_search": true,
+  "unknown_place_404": true,
+  "invalid_page_size_422": true
+}

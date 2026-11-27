@@ -1,0 +1,64 @@
+.cp-services-card { border-color: #a8cdb6; border-radius: 17px; box-shadow: 0 5px 22px #20577a08; }
+.cp-services-card > .cp-admin-table-top { padding: 24px; border-color: #e0edf5; }
+.cp-services-card > .cp-admin-table-top h2 { position: relative; font-size: 23px; color: #173d56; padding-bottom: 11px; }
+.cp-services-card > .cp-admin-table-top h2::after { content: ''; position: absolute; bottom: 0; left: 0; width: 40px; height: 4px; border-radius: 4px; background: #f5c640; }
+.cp-services-card > .cp-admin-table-top .cp-admin-title-count { gap: 14px; }
+.cp-services-card > .cp-admin-table-top .cp-admin-title-count > span { font-size: 13px; color: #28758e; padding: 6px 10px; border: 1px solid #d2e6f3; border-radius: 8px; background: #edf7fd; }
+.cp-services-card > .cp-admin-table-top > .cp-admin-btn { background: #28758e; border-color: #28758e; font-size: 14px; min-height: 44px; }
+.cp-services-card > .cp-admin-table-top > .cp-admin-btn:hover { background: #1f6078; }
+.cp-services-table { min-width: 860px; }
+.cp-services-table > thead > tr > th { background: #fff3ce; color: #67542d; border-bottom: 1px solid #ead8a3; font-size: 14px; padding: 16px 20px; }
+.cp-services-table > thead > tr > th:first-child { width: 39%; }
+.cp-services-table > thead > tr > th:nth-child(2) { width: 14%; }
+.cp-services-table > thead > tr > th:nth-child(3) { width: 18%; }
+.cp-services-table > tbody > .cp-services-row > td { padding: 19px 20px; font-size: 14px; border-color: #e3edf3; }
+.cp-services-table > tbody > .cp-services-row > td:first-child { max-width: none; }
+.cp-services-row.is-selected > td { background: #edf7ef; border-top-color: #c6dece; border-bottom: 1px solid #c6dece; }
+.cp-services-row.is-selected > td:first-child { box-shadow: inset 3px 0 #5ba479; }
+.cp-services-row .cp-admin-service-choice { gap: 13px; }
+.cp-services-row .cp-admin-list-toggle { width: 32px; height: 32px; flex-basis: 32px; border-radius: 9px; border-color: #d3e7f4; background: #eef7fd; color: #28758e; }
+.cp-services-row .cp-admin-list-toggle:hover { background: #d9edf9; }
+.cp-admin-service-symbol { display: grid; place-items: center; width: 34px; height: 34px; flex: 0 0 34px; }
+.cp-admin-service-symbol .cp-category-symbol { width: 34px; height: 34px; }
+.cp-admin-service-symbol .cp-category-symbol svg { width: 65%; height: 65%; }
+.cp-services-row .cp-admin-service-link { margin: 0; padding: 0; border: 0; background: transparent; border-radius: 3px; font-size: 16px; line-height: 1.5; font-weight: 650; color: #24455d; text-align: left; }
+.cp-services-row .cp-admin-service-link:hover { color: #28758e; }
+.cp-service-count { display: inline-grid; place-items: center; min-width: 40px; min-height: 30px; padding: 3px 10px; border-radius: 8px; color: #245e81; background: #e9f5fd; font-size: 15px; font-weight: 650; }
+.cp-services-row .cp-admin-badge { font-size: 12px; padding: 5px 9px; border-radius: 7px; }
+.cp-service-status-button { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-width:112px; min-height:36px; padding:7px 11px; border:1px solid #baddc9; border-radius:9px; background:#eaf6ee; color:#25724d; font-size:13px; font-weight:600; cursor:pointer; }
+.cp-service-status-button > span:first-child { width:7px; height:7px; border-radius:50%; background:currentColor; }
+.cp-service-status-button:hover { background:#daefe2; }
+.cp-service-status-button.is-paused { color:#92702d; background:#fff6dc; border-color:#ead8a5; }
+.cp-service-status-button.is-paused:hover { background:#ffedbe; }
+.cp-service-status-button:disabled { opacity:.65; cursor:not-allowed; }
+.cp-service-status-button[aria-busy="true"] { cursor:wait; }
+[data-service-status-feedback] { display:block; max-width:230px; font-size:11px; color:#687f89; margin-top:5px; }
+[data-service-status-feedback]:empty { display:none; }
+.cp-services-row .cp-admin-row-actions { gap: 8px; max-width: none; flex-wrap: nowrap; }
+.cp-services-row .cp-admin-row-actions a,.cp-services-row .cp-admin-row-actions button { min-height: 38px; font-size: 13px; border-radius: 8px; white-space: nowrap; border-color: #cde1ef; background: #f5faff; color: #28758e; }
+.cp-services-row .cp-admin-row-actions .cp-service-add-place { background: #e1f1fd; }
+.cp-services-row .cp-admin-row-actions a:hover { background: #d4eafa; }
+.cp-services-row .cp-admin-row-actions svg { width: 16px; height: 16px; margin-right: 5px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.cp-services-row .cp-admin-row-actions .cp-admin-danger-link { background: #fff4f2; border-color: #f0d9d5; color: #ad3d37; }
+.cp-services-card .cp-admin-service-details > td { background: #f4f9f5; }
+.cp-services-card .cp-admin-service-details #managed-places { border-color: #bdd8c6; margin: 12px 18px 18px; border-radius: 12px; }
+.cp-services-card .cp-admin-places-table { min-width: 780px; font-size: 14px; }
+.cp-services-card .cp-admin-places-table th { font-size: 13px; background: #eaf4fb; color: #3d6279; }
+.cp-services-card .cp-admin-place-identity strong { font-size: 15px; }
+.cp-services-card .cp-admin-places-table td small { font-size: 11px; color: #78909f; }
+.cp-services-card .cp-admin-places-table .cp-admin-badge { font-size: 11px; }
+.cp-services-card .cp-admin-places-table .cp-admin-row-actions a,.cp-services-card .cp-admin-places-table .cp-admin-row-actions button { font-size: 13px; color: #28758e; background: #f2f8fd; border-color: #d3e5f2; }
+.cp-services-card .cp-admin-places-table .cp-admin-row-actions .cp-admin-danger-link { color: #ad3d37; background: #fff4f2; border-color: #f0d9d5; }
+@media(max-width:550px) {
+    .cp-services-card > .cp-admin-table-top { padding: 18px 16px; flex-wrap: wrap; }
+    .cp-services-card > .cp-admin-table-top h2 { font-size: 21px; }
+    .cp-services-card .cp-services-table,.cp-services-card .cp-admin-places-table { min-width: 0; }
+    .cp-services-table > tbody > .cp-services-row > td { padding: 0; }
+    .cp-services-row.is-selected { background: #edf7ef; box-shadow: inset 3px 0 #5ba479; }
+    .cp-services-table > tbody > .cp-services-row.is-selected > td { background: transparent; border-bottom: 0; box-shadow: none; }
+    .cp-services-card .cp-admin-table td[data-label]::before { font-size: 11px; }
+    .cp-services-row .cp-admin-service-choice { gap: 10px; }
+    .cp-services-row .cp-admin-service-link { font-size: 16px; }
+    .cp-services-row .cp-admin-row-actions { flex-wrap: wrap; }
+    .cp-services-card .cp-admin-service-details #managed-places { margin: 8px; }
+}

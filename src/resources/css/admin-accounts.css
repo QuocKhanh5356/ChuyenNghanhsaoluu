@@ -1,0 +1,42 @@
+.cp-account-group { border:1px solid #d4e4e9; border-radius:17px; box-shadow:0 5px 20px #286c8310; margin-bottom:24px; }
+.cp-account-group > .cp-admin-table-top { padding:22px 24px; border-color:#e2edf1; }
+.cp-account-group > .cp-admin-table-top h2 { position:relative; padding-bottom:10px; font-size:21px; font-weight:700; color:#173f56; line-height:1.4; }
+.cp-account-group > .cp-admin-table-top h2::after { content:''; position:absolute; bottom:0; left:0; width:36px; height:3px; border-radius:3px; background:#edc65a; }
+.cp-account-group > .cp-admin-table-top > span { padding:6px 11px; border:1px solid #d1e6f2; border-radius:8px; background:#eef7fd; color:#397491; font-size:13px; white-space:nowrap; }
+.cp-account-group .cp-account-table { table-layout:fixed; font-size:15px; color:#294b60; }
+.cp-account-group .cp-account-table th { padding:15px 22px; background:#edf6fb; border-bottom:1px solid #dceaf1; color:#355b70; font-size:14px; font-weight:650; }
+.cp-account-group .cp-account-table th:nth-child(1) { width:36%; }
+.cp-account-group .cp-account-table th:nth-child(2) { width:17%; }
+.cp-account-group .cp-account-table th:nth-child(3) { width:17%; }
+.cp-account-group .cp-account-table th:nth-child(4) { width:30%; }
+.cp-account-group .cp-account-table td { padding:21px 22px; border-color:#e7eff2; line-height:1.5; }
+.cp-account-group .cp-account-table td:first-child { max-width:none; }
+.cp-account-group .cp-account-table tbody tr:hover { background:#f7fbfd; }
+.cp-account-group .cp-admin-account-identity { gap:14px; }
+.cp-account-group .cp-admin-account-identity strong { display:block; font-size:17px; font-weight:650; color:#1d4055; line-height:1.45; }
+.cp-account-group .cp-admin-account-identity small { margin-top:5px; font-size:14px; line-height:1.5; color:#708797; overflow-wrap:anywhere; }
+.cp-account-group .cp-admin-account-avatar { width:50px; height:50px; flex-basis:50px; font-size:21px; box-shadow:0 0 0 1px #c9e0de; border:3px solid #fff; background:#e4f2ec; }
+.cp-account-group .cp-admin-badge { display:inline-flex; align-items:center; gap:7px; padding:7px 10px; border-radius:8px; font-size:13px; font-weight:500; white-space:nowrap; }
+.cp-account-group .cp-admin-badge::before { content:''; width:6px; height:6px; border-radius:50%; background:currentColor; flex-shrink:0; }
+.cp-account-group .cp-admin-row-actions button { min-height:41px; padding:9px 13px; border-radius:9px; font-size:14px; }
+.cp-account-group .cp-admin-row-actions .cp-admin-muted { color:#788e9d; font-size:13px; }
+@media(max-width:1000px) and (min-width:651px) {
+    .cp-account-group .cp-account-table td,.cp-account-group .cp-account-table th { padding-inline:16px; }
+}
+@media(max-width:650px) {
+    .cp-account-group > .cp-admin-table-top { padding:18px; gap:12px; flex-wrap:wrap; }
+    .cp-account-group > .cp-admin-table-top h2 { font-size:19px; }
+    .cp-account-group .cp-account-table { display:block; min-width:0; table-layout:auto; }
+    .cp-account-group .cp-account-table thead { display:none; }
+    .cp-account-group .cp-account-table tbody { display:block; }
+    .cp-account-group .cp-account-table tr { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:17px 12px; padding:20px 18px; border-bottom:1px solid #e3edf2; }
+    .cp-account-group .cp-account-table tr:last-child { border-bottom:0; }
+    .cp-account-group .cp-account-table td { display:block; min-width:0; padding:0; border:0; overflow-wrap:anywhere; font-size:14px; }
+    .cp-account-group .cp-account-table td:first-child,.cp-account-group .cp-account-table td:last-child { grid-column:1 / -1; }
+    .cp-account-group .cp-account-table td[data-label]::before { content:attr(data-label); display:block; margin-bottom:7px; font-size:12px; color:#7a91a0; }
+    .cp-account-group .cp-account-table td[data-label="Thao tác"]::before { display:none; }
+    .cp-account-group .cp-admin-account-identity strong { font-size:16px; }
+    .cp-account-group .cp-admin-account-identity small { font-size:13px; }
+    .cp-account-group .cp-admin-row-actions { max-width:none; }
+    .cp-account-group .cp-admin-row-actions button { min-height:42px; }
+}

@@ -1,0 +1,1 @@
+<span class="cp-review-status cp-review-{{ $place->status }}">{{ ['pending' => 'Chờ duyệt', 'approved' => 'Đã duyệt', 'rejected' => 'Đã từ chối'][$place->status] ?? 'Chưa xác định' }}</span>

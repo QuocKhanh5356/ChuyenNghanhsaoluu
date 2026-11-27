@@ -1,0 +1,277 @@
+{
+  "collected_at": "2026-11-16",
+  "scope": "Bốn phường Trà Vinh, Hòa Thuận, Nguyệt Hóa, Long Đức thuộc tỉnh Vĩnh Long",
+  "coverage": "Dữ liệu có nguồn tại thời điểm thu thập; không cam kết đầy đủ cơ sở hoặc đang hoạt động. Không sử dụng điểm minh họa.",
+  "licenses": {
+    "openstreetmap": "ODbL 1.0; https://www.openstreetmap.org/copyright"
+  },
+  "places": [
+    {
+      "category_slug": "khach-san",
+      "name": "Phuong Dong",
+      "address": "Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936157,
+      "longitude": 106.340429,
+      "source_provider": "openstreetmap",
+      "source_id": "node/4512175089",
+      "source_url": "https://www.openstreetmap.org/node/4512175089",
+      "description": "Vị trí điểm được ghi nhận trên OpenStreetMap. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "khach-san",
+      "name": "Phuong Dong",
+      "address": "Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936299,
+      "longitude": 106.340524,
+      "source_provider": "openstreetmap",
+      "source_id": "node/4677938093",
+      "source_url": "https://www.openstreetmap.org/node/4677938093",
+      "description": "Vị trí điểm được ghi nhận trên OpenStreetMap. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "khach-san",
+      "name": "Nguyet Que Hotel",
+      "address": "Phường Long Đức, tỉnh Vĩnh Long",
+      "latitude": 9.959591,
+      "longitude": 106.341589,
+      "source_provider": "openstreetmap",
+      "source_id": "node/7890136385",
+      "source_url": "https://www.openstreetmap.org/node/7890136385",
+      "description": "Vị trí điểm được ghi nhận trên OpenStreetMap. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-xang",
+      "name": "Cây xăng Phú Hoà",
+      "address": "Phường Long Đức, tỉnh Vĩnh Long",
+      "latitude": 9.95362,
+      "longitude": 106.321063,
+      "source_provider": "openstreetmap",
+      "source_id": "node/9861816699",
+      "source_url": "https://www.openstreetmap.org/node/9861816699",
+      "description": "Vị trí điểm được ghi nhận trên OpenStreetMap. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "benh-vien",
+      "name": "Bệnh viện Đa khoa Tp Trà Vinh",
+      "address": "Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.926435,
+      "longitude": 106.341919,
+      "source_provider": "openstreetmap",
+      "source_id": "way/288574311",
+      "source_url": "https://www.openstreetmap.org/way/288574311",
+      "description": "Ghim là điểm đại diện khuôn viên trên OpenStreetMap, không xác định cổng vào. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "khach-san",
+      "name": "Nhà khách Công an Tỉnh Trà Vinh",
+      "address": "Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.937309,
+      "longitude": 106.336895,
+      "source_provider": "openstreetmap",
+      "source_id": "way/288579055",
+      "source_url": "https://www.openstreetmap.org/way/288579055",
+      "description": "Ghim là điểm đại diện khuôn viên trên OpenStreetMap, không xác định cổng vào. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "khach-san",
+      "name": "Nhà khách Trà Vinh",
+      "address": "Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936277,
+      "longitude": 106.339773,
+      "source_provider": "openstreetmap",
+      "source_id": "way/288585292",
+      "source_url": "https://www.openstreetmap.org/way/288585292",
+      "description": "Ghim là điểm đại diện khuôn viên trên OpenStreetMap, không xác định cổng vào. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "benh-vien",
+      "name": "Bệnh viện Đa khoa tỉnh Trà Vinh",
+      "address": "Phường Nguyệt Hóa, tỉnh Vĩnh Long",
+      "latitude": 9.932674,
+      "longitude": 106.323179,
+      "source_provider": "openstreetmap",
+      "source_id": "way/1091537222",
+      "source_url": "https://www.openstreetmap.org/way/1091537222",
+      "description": "Ghim là điểm đại diện khuôn viên trên OpenStreetMap, không xác định cổng vào. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "benh-vien",
+      "name": "Bệnh viện Quân dân y tỉnh Trà Vinh",
+      "address": "Phường Nguyệt Hóa, tỉnh Vĩnh Long",
+      "latitude": 9.92865,
+      "longitude": 106.332898,
+      "source_provider": "openstreetmap",
+      "source_id": "way/1160399091",
+      "source_url": "https://www.openstreetmap.org/way/1160399091",
+      "description": "Ghim là điểm đại diện khuôn viên trên OpenStreetMap, không xác định cổng vào. Nguồn chưa cung cấp số nhà và tên đường.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "atm",
+      "name": "ATM Agribank - Chi nhánh số 2 Trà Vinh",
+      "address": "Đường Trần Phú, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.93305,
+      "longitude": 106.34361,
+      "source_provider": "worldplaces",
+      "source_id": "94379853",
+      "source_url": "https://vietnam.worldplaces.me/vi/review/94379853-ngan-hang-nong-nghiep-va-phat-trien-nong-thon-viet-nam-chi-nhanh-so-2-tra-vinh.html",
+      "description": "Danh bạ bản đồ phân loại địa điểm là ATM. Tên đơn vị theo danh bạ; chưa xác minh máy và giờ phục vụ.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "dich-vu-cong-cong",
+      "name": "Cho thuê xe du lịch Ngọc Anh",
+      "address": "14 Phan Chu Trinh, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.94084,
+      "longitude": 106.34154,
+      "source_provider": "worldplaces",
+      "source_id": "113933313",
+      "source_url": "https://vietnam.worldplaces.me/vi/review/113933313-cho-thue-xe-du-lich-ngoc-anh.html",
+      "description": "Dữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "dich-vu-cong-cong",
+      "name": "Thuê xe du lịch, ô tô tự lái Trà Vinh",
+      "address": "17 Nguyễn Thị Minh Khai, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.934555,
+      "longitude": 106.336345,
+      "source_provider": "tanitour",
+      "source_id": "thue-xe-du-lich-o-to-tu-lai-tra-vinh-phuong-2",
+      "source_url": "https://tanitour.vn/thue-xe-du-lich-o-to-tu-lai-tra-vinh-phuong-2/",
+      "description": "Dữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "rua-xe-o-to",
+      "name": "Tiệm rửa xe ô tô 87A",
+      "address": "87A Phạm Ngũ Lão, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.949773,
+      "longitude": 106.341093,
+      "source_provider": "sotayvang",
+      "source_id": "tiem-rua-xe-oto-87a-phuong-1",
+      "source_url": "https://sotayvang.com/tiem-rua-xe-oto-87a-phuong-1/",
+      "description": "Dữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "nha-thuoc",
+      "name": "Nhà thuốc FPT Long Châu - Điện Biên Phủ",
+      "address": "41 Điện Biên Phủ, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.933811,
+      "longitude": 106.341492,
+      "source_provider": "sotayvang",
+      "source_id": "nha-thuoc-fpt-long-chau-phuong-3",
+      "source_url": "https://sotayvang.com/nha-thuoc-fpt-long-chau-phuong-3/",
+      "description": "Dữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "nha-thuoc",
+      "name": "Nhà thuốc Đông y Huệ Quần",
+      "address": "119 Lê Lợi, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936474,
+      "longitude": 106.341411,
+      "source_provider": "tanitour",
+      "source_id": "nha-thuoc-dong-y-hue-quan",
+      "source_url": "https://tanitour.vn/nha-thuoc-dong-y-hue-quan/",
+      "description": "Dữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-sac",
+      "name": "Trạm sạc VinFast - CHXD PVO Long Bình",
+      "address": "185 Hùng Vương, Phường Hòa Thuận, tỉnh Vĩnh Long",
+      "latitude": 9.937223,
+      "longitude": 106.346169,
+      "source_provider": "evcs",
+      "source_id": "vlo0077",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-chxd-pvo-long-binh-c.vlo0077.html",
+      "description": "Vị trí từ liên kết chỉ đường của bản đồ EVCS. Kiểm tra ứng dụng của đơn vị vận hành trước khi đến sạc.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-xang",
+      "name": "CHXD PVO Long Bình",
+      "address": "185 Hùng Vương, Phường Hòa Thuận, tỉnh Vĩnh Long",
+      "latitude": 9.937223,
+      "longitude": 106.346169,
+      "source_provider": "evcs",
+      "source_id": "vlo0077-fuel",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-chxd-pvo-long-binh-c.vlo0077.html",
+      "description": "Cửa hàng xăng dầu được ghi nhận trong tên địa điểm của bản đồ EVCS. Ghim dùng vị trí trạm sạc trong khuôn viên, không xác định trụ bơm.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-sac",
+      "name": "Trạm sạc VinFast - Vincom Plaza Trà Vinh - phía sau",
+      "address": "Bãi đỗ xe ngoài trời phía sau Vincom Plaza, 24 Nguyễn Thị Minh Khai, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936181,
+      "longitude": 106.337288,
+      "source_provider": "evcs",
+      "source_id": "tvi0014",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-vincom-plaza-tra-vinh-c.tvi0014.html",
+      "description": "Vị trí từ liên kết chỉ đường của bản đồ EVCS. Kiểm tra ứng dụng của đơn vị vận hành trước khi đến sạc.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "diem-uong-nuoc",
+      "name": "Bãi đỗ xe Vincom Plaza Trà Vinh - phía sau",
+      "address": "Bãi đỗ xe ngoài trời phía sau Vincom Plaza, 24 Nguyễn Thị Minh Khai, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.936181,
+      "longitude": 106.337288,
+      "source_provider": "evcs",
+      "source_id": "tvi0014-parking",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-vincom-plaza-tra-vinh-c.tvi0014.html",
+      "description": "Bãi đỗ xe được nguồn mô tả tại vị trí trạm sạc. Ghim đại diện khu vực đỗ xe; cần kiểm tra quy định sử dụng tại chỗ.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-sac",
+      "name": "Trạm sạc VinFast - Vincom Plaza Trà Vinh - phía trước",
+      "address": "Bãi đỗ xe ngoài trời phía trước Vincom Plaza, 24 Nguyễn Thị Minh Khai, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.93569,
+      "longitude": 106.336868,
+      "source_provider": "evcs",
+      "source_id": "tvi0013",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-vincom-plaza-tra-vinh-mat-phia-truoc-tttm-c.tvi0013.html",
+      "description": "Vị trí từ liên kết chỉ đường của bản đồ EVCS. Kiểm tra ứng dụng của đơn vị vận hành trước khi đến sạc.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "diem-uong-nuoc",
+      "name": "Bãi đỗ xe Vincom Plaza Trà Vinh - phía trước",
+      "address": "Bãi đỗ xe ngoài trời phía trước Vincom Plaza, 24 Nguyễn Thị Minh Khai, Phường Trà Vinh, tỉnh Vĩnh Long",
+      "latitude": 9.93569,
+      "longitude": 106.336868,
+      "source_provider": "evcs",
+      "source_id": "tvi0013-parking",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-vincom-plaza-tra-vinh-mat-phia-truoc-tttm-c.tvi0013.html",
+      "description": "Bãi đỗ xe được nguồn mô tả tại vị trí trạm sạc. Ghim đại diện khu vực đỗ xe; cần kiểm tra quy định sử dụng tại chỗ.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-sac",
+      "name": "Trạm sạc VinFast - CHXD PVOIL Trà Vinh số 10",
+      "address": "Phường Long Đức, tỉnh Vĩnh Long",
+      "latitude": 9.972247,
+      "longitude": 106.352936,
+      "source_provider": "evcs",
+      "source_id": "tvi0029",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-cua-hang-xang-dau-pvoil-tra-vinh-so-10-c.tvi0029.html",
+      "description": "Vị trí từ liên kết chỉ đường của bản đồ EVCS. Kiểm tra ứng dụng của đơn vị vận hành trước khi đến sạc.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    },
+    {
+      "category_slug": "tram-xang",
+      "name": "CHXD PVOIL Trà Vinh số 10",
+      "address": "Phường Long Đức, tỉnh Vĩnh Long",
+      "latitude": 9.972247,
+      "longitude": 106.352936,
+      "source_provider": "evcs",
+      "source_id": "tvi0029-fuel",
+      "source_url": "https://evcs.vn/tram-sac-vinfast-cua-hang-xang-dau-pvoil-tra-vinh-so-10-c.tvi0029.html",
+      "description": "Cửa hàng xăng dầu được ghi nhận trong tên địa điểm của bản đồ EVCS. Ghim dùng vị trí trạm sạc trong khuôn viên, không xác định trụ bơm.\nDữ liệu tra cứu từ nguồn bản đồ ngày 16/11/2026; chưa xác minh thực địa. Không xác nhận tình trạng hoạt động theo thời gian thực."
+    }
+  ],
+  "skipped": [
+    {
+      "id": "node/4428326290",
+      "reason": "missing_name_or_boarding_house"
+    },
+    {
+      "id": "node/4689895590",
+      "reason": "missing_name_or_boarding_house"
+    },
+    {
+      "id": "node/4793310544",
+      "reason": "missing_name_or_boarding_house"
+    }
+  ]
+}

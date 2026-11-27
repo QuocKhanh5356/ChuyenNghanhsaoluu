@@ -1,0 +1,27 @@
+[BaoCao] TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ
+[Normal] KHOA CÔNG NGHỆ THÔNG TIN
+[Normal] ĐỀ TÀI
+[Normal] ỨNG DỤNG HỖ TRỢ PHÁT TRIỂN
+LỘ TRÌNH NGHỀ NGHIỆP VÀ KỸ NĂNG
+CHO SINH VIÊN CÔNG NGHỆ THÔNG TIN
+[Normal] Vĩnh Long, tháng 11 năm 2026
+[BaoCao] TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ
+[Normal] KHOA CÔNG NGHỆ THÔNG TIN
+[Normal] ĐỀ TÀI
+[Normal] ỨNG DỤNG HỖ TRỢ PHÁT TRIỂN
+LỘ TRÌNH NGHỀ NGHIỆP VÀ KỸ NĂNG
+CHO SINH VIÊN CÔNG NGHỆ THÔNG TIN
+[Normal] Vĩnh Long, tháng 11 năm 2026
+
+TABLE 0
+Giáo viên hướng dẫn
+     TS. Thạch Kọng Saoane | Sinh viên thực hiện:
+Họ tên: Trần Quốc Khánh
+MSSV: 110123116
+
+
+TABLE 1
+Giáo viên hướng dẫn
+     TS. Thạch Kọng Saoane | Sinh viên thực hiện:
+     Họ tên: Trần Quốc Khánh
+     MSSV: 110123116

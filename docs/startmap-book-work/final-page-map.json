@@ -1,0 +1,277 @@
+[
+  {
+    "page": 1,
+    "length": 338,
+    "start": "TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ \nKHOA CÔNG NGHỆ THÔNG TIN \n \n \n \n \n \nBÁO CÁO ĐỒ ÁN \n \n \nXÂY DỰNG WEBSITE TRA CỨU"
+  },
+  {
+    "page": 2,
+    "length": 347,
+    "start": "TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ \nKHOA CÔNG NGHỆ THÔNG TIN \n \n \n \n \n \n \nBÁO CÁO ĐỒ ÁN \n \n \nXÂY DỰNG WEBSITE TRA C"
+  },
+  {
+    "page": 3,
+    "length": 1493,
+    "start": "Trần Quốc Khánh i \n  \nLỜI MỞ ĐẦU \nBáo cáo trình bày quá trình xây dựng StartMap, website tra cứu và đóng góp đ"
+  },
+  {
+    "page": 4,
+    "length": 1957,
+    "start": "Trần Quốc Khánh ii \n  \nTÓM TẮT BÁO CÁO \nStartMap là website hỗ trợ tra cứu địa điểm tiện ích cộng đồng theo tê"
+  },
+  {
+    "page": 5,
+    "length": 5301,
+    "start": "Trần Quốc Khánh iii \n  \nMỤC LỤC \nCHƯƠNG 1  TỔNG QUAN ĐỀ TÀI .................................................."
+  },
+  {
+    "page": 6,
+    "length": 1235,
+    "start": "Trần Quốc Khánh iv \n  \n6.3  Kế hoạch hoàn thiện theo thứ tự ưu tiên .........................................."
+  },
+  {
+    "page": 7,
+    "length": 1987,
+    "start": "Trần Quốc Khánh v \n  \nDANH MỤC HÌNH \nHình 1  Phân nhóm chức năng theo ba tác nhân ............................"
+  },
+  {
+    "page": 8,
+    "length": 2567,
+    "start": "Trần Quốc Khánh vi \n  \nDANH MỤC BẢNG \nBảng 1  Phạm vi thực hiện đề tài ......................................."
+  },
+  {
+    "page": 9,
+    "length": 753,
+    "start": "Trần Quốc Khánh vii \n  \nDANH MỤC TỪ VIẾT TẮT \nTừ viết tắt Diễn giải \nAPI Giao diện lập trình ứng dụng, dùng để"
+  },
+  {
+    "page": 10,
+    "length": 2011,
+    "start": "Trần Quốc Khánh 1 \nCHƯƠNG 1  TỔNG QUAN ĐỀ TÀI \n1.1  Lý do chọn đề tài \nKhi cần tìm ATM, trạm xăng, hiệu thuốc "
+  },
+  {
+    "page": 11,
+    "length": 1850,
+    "start": "Trần Quốc Khánh 2 \n1.3  Đối tượng và phạm vi nghiên cứu \nBảng 1  Phạm vi thực hiện đề tài \nNội dung Phạm vi xá"
+  },
+  {
+    "page": 12,
+    "length": 2338,
+    "start": "Trần Quốc Khánh 3 \nCHƯƠNG 2  CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ \n2.1  Tổ chức ứng dụng theo MVC và các lớp xử lý \nTr"
+  },
+  {
+    "page": 13,
+    "length": 1533,
+    "start": "Trần Quốc Khánh 4 \nCác bảng nghiệp vụ dùng InnoDB và bộ ký tự utf8mb4. Dữ liệu tên, địa chỉ và mô \ntả tiếng Vi"
+  },
+  {
+    "page": 14,
+    "length": 1585,
+    "start": "Trần Quốc Khánh 5 \n2.5  Giao diện và công cụ phát triển \nBảng 2  Công nghệ và công cụ sử dụng \nThành phần Vai "
+  },
+  {
+    "page": 15,
+    "length": 861,
+    "start": "Trần Quốc Khánh 6 \nCHƯƠNG 3  PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG \n3.1  Phân tích tác nhân và nhu cầu sử dụng \nHệ th"
+  },
+  {
+    "page": 16,
+    "length": 1780,
+    "start": "Trần Quốc Khánh 7 \n3.2  Yêu cầu chức năng \nBảng 3  Danh sách yêu cầu chức năng \nMã Nhóm yêu cầu Nội dung cần đ"
+  },
+  {
+    "page": 17,
+    "length": 1484,
+    "start": "Trần Quốc Khánh 8 \nphản hồi ở quy mô lớn hoặc tỷ lệ sẵn sàng. Vì vậy, các chỉ tiêu hiệu năng này được xem \nlà "
+  },
+  {
+    "page": 18,
+    "length": 1376,
+    "start": "Trần Quốc Khánh 9 \n3.4.3  Gửi đóng góp mới \nThành phần Đặc tả \nTác nhân Thành viên đang hoạt động. \nĐiều kiện "
+  },
+  {
+    "page": 19,
+    "length": 1221,
+    "start": "Trần Quốc Khánh 10 \n3.4.5  Quản lý địa điểm \nThành phần Đặc tả \nTác nhân Quản trị viên đang hoạt động. \nĐiều k"
+  },
+  {
+    "page": 20,
+    "length": 1691,
+    "start": "Trần Quốc Khánh 11 \n3.4.7  Đặt lại mật khẩu \nThành phần Đặc tả \nTác nhân Chủ tài khoản đang hoạt động và chưa "
+  },
+  {
+    "page": 21,
+    "length": 955,
+    "start": "Trần Quốc Khánh 12 \nQuy tắc Cách áp dụng \nẢnh đại diện Đầu vào tối đa 2 MB, kích thước từ 64 tới 4096 px mỗi c"
+  },
+  {
+    "page": 22,
+    "length": 871,
+    "start": "Trần Quốc Khánh 13 \n3.6  Kiến trúc và trình tự xử lý \n \nHình 3  Các lớp xử lý và thành phần triển khai hiện tạ"
+  },
+  {
+    "page": 23,
+    "length": 1230,
+    "start": "Trần Quốc Khánh 14 \n \nHình 4  Trình tự từ thao tác tìm kiếm tới danh sách và ghim \nAPI danh sách trả data kèm "
+  },
+  {
+    "page": 24,
+    "length": 832,
+    "start": "Trần Quốc Khánh 15 \nMô hình chia dữ liệu thành các thực thể độc lập để giảm lặp. Tên loại tiện ích nằm \ntrong "
+  },
+  {
+    "page": 25,
+    "length": 1464,
+    "start": "Trần Quốc Khánh 16 \nTrường Kiểu và ràng buộc Ý nghĩa \nrole ENUM user hoặc admin Vai trò trong hệ thống. \nis_ac"
+  },
+  {
+    "page": 26,
+    "length": 1085,
+    "start": "Trần Quốc Khánh 17 \nTrường hoặc nhóm Kiểu và ràng buộc Vai trò \nsubmitted_by FK tới nguoi_dung.id Tài khoản tạ"
+  },
+  {
+    "page": 27,
+    "length": 1462,
+    "start": "Trần Quốc Khánh 18 \n3.7.4  Bảng ảnh và nhật ký duyệt \nBảng 8  Thiết kế bảng ảnh và nhật ký kiểm duyệt \nBảng Tr"
+  },
+  {
+    "page": 28,
+    "length": 1051,
+    "start": "Trần Quốc Khánh 19 \nBảng 10  Tám bảng kỹ thuật được đặt tên tiếng Việt không dấu \nTên bảng kỹ thuật Tên tương "
+  },
+  {
+    "page": 29,
+    "length": 2034,
+    "start": "Trần Quốc Khánh 20 \n3.7.6  Ràng buộc và hướng tối ưu đã áp dụng \nBảng 11  Các biện pháp tổ chức và tối ưu dữ l"
+  },
+  {
+    "page": 30,
+    "length": 1709,
+    "start": "Trần Quốc Khánh 21 \nCHƯƠNG 4  XÂY DỰNG VÀ TRIỂN KHAI STARTMAP \n4.1  Môi trường triển khai và tổ chức mã nguồn "
+  },
+  {
+    "page": 31,
+    "length": 1514,
+    "start": "Trần Quốc Khánh 22 \n4.2  Thu thập dữ liệu và lớp ranh giới \nTệp tra -vinh-wards-boundaries.json lưu bốn đa giá"
+  },
+  {
+    "page": 32,
+    "length": 1474,
+    "start": "Trần Quốc Khánh 23 \nTại thời điểm lập báo cáo, cơ sở dữ liệu có 29 địa điểm chưa xóa, 28 điểm đáp ứng \nđiều ki"
+  },
+  {
+    "page": 33,
+    "length": 1392,
+    "start": "Trần Quốc Khánh 24 \n \nHình 7  Trang Khám phá với bộ lọc ATM và hai điểm công khai \nNgười dùng chọn tên địa điể"
+  },
+  {
+    "page": 34,
+    "length": 1277,
+    "start": "Trần Quốc Khánh 25 \nbáo cáo, không phải lỗi tải dữ liệu. Chức năng ghi và bỏ lưu được xử lý bằng các tuyến \nPO"
+  },
+  {
+    "page": 35,
+    "length": 490,
+    "start": "Trần Quốc Khánh 26 \n \nHình 9  Phần đầu trang Đóng góp của tài khoản quản trị dùng để minh họa \nCác điểm do tài"
+  },
+  {
+    "page": 36,
+    "length": 1388,
+    "start": "Trần Quốc Khánh 27 \nBiểu mẫu gửi mới yêu cầu tên, địa chỉ, danh mục hoạt động và tọa độ. Người dùng \nchọn vị t"
+  },
+  {
+    "page": 37,
+    "length": 437,
+    "start": "Trần Quốc Khánh 28 \n \nHình 11  Trang tổng quan quản trị StartMap \n \nHình 12  Danh sách quản lý địa điểm và các"
+  },
+  {
+    "page": 38,
+    "length": 1285,
+    "start": "Trần Quốc Khánh 29 \nChức năng quản lý ảnh trong phạm vi hiện tại gắn với ảnh đóng góp và quyền đọc \ntệp. Báo c"
+  },
+  {
+    "page": 39,
+    "length": 1287,
+    "start": "Trần Quốc Khánh 30 \nquản trị viên đang hoạt động và không cho người quản trị tự khóa chính phiên đang \ndùng. K"
+  },
+  {
+    "page": 40,
+    "length": 1420,
+    "start": "Trần Quốc Khánh 31 \n \nHình 15  Giao diện đăng ký và xác nhận mật khẩu \nKhi đăng nhập thành công, phiên được tá"
+  },
+  {
+    "page": 41,
+    "length": 1427,
+    "start": "Trần Quốc Khánh 32 \n \nHình 16  Trang yêu cầu liên kết đặt lại mật khẩu và thông báo môi trường cục bộ \nMôi trư"
+  },
+  {
+    "page": 42,
+    "length": 725,
+    "start": "Trần Quốc Khánh 33 \n \nHình 17  Cửa sổ kéo cắt phóng to xoay và lưu ảnh đại diện \nMáy chủ kiểm tra tệp độc lập "
+  },
+  {
+    "page": 43,
+    "length": 1233,
+    "start": "Trần Quốc Khánh 34 \n4.10  Các tuyến xử lý tiêu biểu \nBảng 14  Một số tuyến trong ứng dụng hiện tại \nPhương thứ"
+  },
+  {
+    "page": 44,
+    "length": 1795,
+    "start": "Trần Quốc Khánh 35 \nCHƯƠNG 5  KIỂM THỬ VÀ ĐÁNH GIÁ KẾT QUẢ \n5.1  Mục tiêu và môi trường kiểm thử \nKiểm thử tập"
+  },
+  {
+    "page": 45,
+    "length": 1790,
+    "start": "Trần Quốc Khánh 36 \nsát được thuộc nội dung văn bản. Cần cập nhật kỳ vọng và chạy lại trước khi kết luận \ntoàn"
+  },
+  {
+    "page": 46,
+    "length": 1805,
+    "start": "Trần Quốc Khánh 37 \nMã Tình huống tiêu biểu Kết quả cần bảo đảm và bằng chứng \nKT10 Nhập dữ liệu bản đồ Chạy t"
+  },
+  {
+    "page": 47,
+    "length": 1967,
+    "start": "Trần Quốc Khánh 38 \n5.5  Quan sát giao diện trên trình duyệt \nCác trang đăng nhập, đăng ký, quên mật khẩu, Khá"
+  },
+  {
+    "page": 48,
+    "length": 1717,
+    "start": "Trần Quốc Khánh 39 \nHạng mục Hiện trạng Cần tiếp tục \nĐổi email/mật khẩu \ntrong Tài khoản \nMới có giao diện, n"
+  },
+  {
+    "page": 49,
+    "length": 2298,
+    "start": "Trần Quốc Khánh 40 \nCHƯƠNG 6  KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN \n6.1  Kết quả đạt được \nĐến ngày 16/11/2026, StartM"
+  },
+  {
+    "page": 50,
+    "length": 1785,
+    "start": "Trần Quốc Khánh 41 \n6.3  Kế hoạch hoàn thiện theo thứ tự ưu tiên \nBảng 19  Thứ tự ưu tiên cho giai đoạn hoàn t"
+  },
+  {
+    "page": 51,
+    "length": 1220,
+    "start": "Trần Quốc Khánh 42 \nTÀI LIỆU THAM KHẢO \nCác tài liệu trực tuyến dưới đây được đối chiếu ngày 16/11/2026. Những"
+  },
+  {
+    "page": 52,
+    "length": 1405,
+    "start": "Trần Quốc Khánh 43 \nPHỤ LỤC A  DỮ LIỆU VÀ CÁCH TRUY VẾT \nA.1  Danh sách địa điểm công khai tại mốc báo cáo \nBả"
+  },
+  {
+    "page": 53,
+    "length": 1545,
+    "start": "Trần Quốc Khánh 44 \nSTT Tên địa điểm Loại tiện ích \n18 Tiệm rửa xe ô tô 87A Rửa xe ô tô \n19 Nhà thuốc FPT Long"
+  },
+  {
+    "page": 54,
+    "length": 1885,
+    "start": "Trần Quốc Khánh 45 \nPHỤ LỤC B  HƯỚNG DẪN CHẠY VÀ TRÌNH DIỄN \nB.1  Khởi động và kiểm tra môi trường \nHướng dẫn "
+  },
+  {
+    "page": 55,
+    "length": 1467,
+    "start": "Trần Quốc Khánh 46 \nBước Thao tác Điểm cần trình bày \n8 Mở Quên mật khẩu và trình bày luồng \ntoken. \nMôi trườn"
+  }
+]

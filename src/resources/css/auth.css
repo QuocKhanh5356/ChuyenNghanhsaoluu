@@ -1,0 +1,77 @@
+/* Trang tài khoản dùng chung layout MVC; không thay đổi CSS bản đồ. */
+.cp-nav { flex-wrap: wrap; padding-block: 16px; }
+.cp-account-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 10px 16px; }
+.cp-account-nav form { margin: 0; }
+.cp-account-link { color: var(--cp-green); font-weight: 600; text-decoration: none; font-size: 13px; }
+.cp-account-link:hover { color: #0e624d; text-decoration: underline; }
+.cp-account-button { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 9px 15px; border: 1px solid var(--cp-green); border-radius: 8px; background: var(--cp-green); color: #fff; font-size: 13px; font-weight: 600; text-decoration: none; }
+.cp-account-button:hover { background: #0e624d; color: #fff; }
+.cp-flash { margin-block: 18px 0; padding: 14px 18px; color: #20563f; background: #e7f4eb; border: 1px solid #bcdcc7; border-radius: 10px; }
+.cp-auth-shell { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); max-width: 1060px; margin-block: 42px; border: 1px solid var(--cp-border); border-radius: 20px; overflow: hidden; background: #fff; }
+.cp-auth-intro { background: #123f35; color: #fff; padding: 54px 42px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.cp-auth-eyebrow { color: #b8ddc5; font-size: 10px; letter-spacing: 1.8px; font-weight: 700; }
+.cp-auth-intro h1 { font-size: clamp(32px, 4vw, 48px); line-height: 1.15; letter-spacing: -1.4px; margin: 24px 0 20px; font-weight: 650; }
+.cp-auth-intro > p { max-width: 340px; color: #d3e4dc; font-size: 15px; line-height: 1.8; }
+.cp-auth-note { display: flex; gap: 16px; border-top: 1px solid #3e6659; padding-top: 25px; margin-top: 26px; }
+.cp-auth-note > span { font-size: 35px; line-height: 1; color: #b8dd8b; }
+.cp-auth-note p { margin: 0; font-size: 13px; line-height: 1.8; color: #c5dcd0; }
+.cp-auth-intro > a { margin-top: 26px; color: #e2f0e6; font-size: 13px; text-underline-offset: 5px; }
+.cp-auth-card { min-width: 0; padding: 42px; }
+.cp-auth-kicker { font-size: 10px; letter-spacing: 1.6px; color: #587c69; font-weight: 750; }
+.cp-auth-card h2 { margin: 10px 0 12px; font-size: 30px; font-weight: 650; letter-spacing: -.8px; }
+.cp-auth-description { color: var(--cp-muted); line-height: 1.8; margin-bottom: 26px; }
+.cp-auth-field { margin-bottom: 18px; }
+.cp-auth-field label { display: block; margin-bottom: 8px; color: #36594b; font-size: 13px; font-weight: 650; }
+.cp-auth-field input { display: block; min-width: 0; width: 100%; min-height: 46px; border: 1px solid #d3dfd6; border-radius: 8px; background: #fcfdfb; padding: 11px 13px; font-size: 16px; color: var(--cp-ink); }
+.cp-auth-field input:focus { outline: 3px solid #14796020; outline-offset: 1px; border-color: #53947b; }
+.cp-auth-field input[aria-invalid='true'] { border-color: #b6433b; }
+.cp-password-field { position: relative; }
+.cp-password-field input { padding-right: 68px; }
+.cp-password-toggle { position: absolute; right: 6px; top: 4px; bottom: 4px; min-width: 51px; border: 0; border-radius: 5px; background: transparent; color: #2c6f58; font-size: 13px; font-weight: 650; }
+.cp-password-toggle:hover { background: #edf5ed; }
+.cp-auth-help, .cp-auth-progress { font-size: 12px; color: var(--cp-muted); line-height: 1.6; margin: 8px 0 0; }
+.cp-auth-submit { width: 100%; min-height: 48px; margin-top: 6px; padding: 12px 18px; border: 0; border-radius: 8px; background: var(--cp-green); color: #fff; font-size: 14px; font-weight: 650; }
+.cp-auth-submit:hover { background: #0e624d; }
+.cp-auth-submit:disabled { opacity: .7; cursor: wait; }
+.cp-auth-switch { margin: 24px 0 0; text-align: center; color: var(--cp-muted); font-size: 13px; }
+.cp-auth-switch a { color: var(--cp-green); font-weight: 650; }
+.cp-form-errors { padding: 14px 16px; margin-bottom: 22px; border: 1px solid #e8bbb7; border-radius: 8px; background: #fff5f3; color: #8e302b; font-size: 13px; line-height: 1.7; }
+.cp-form-errors ul { margin: 6px 0 0; padding-left: 18px; }
+.cp-input-error { color: #a0352f; margin: 7px 0 0; font-size: 12px; }
+.cp-account-main { max-width: 960px; margin-block: 44px 60px; }
+.cp-account-main h1 { font-size: clamp(25px, 3vw, 36px); font-weight: 650; margin: 12px 0 15px; overflow-wrap: anywhere; }
+.cp-account-card { background: #fff; border: 1px solid var(--cp-border); border-radius: 14px; padding: 30px; }
+.cp-account-card h2 { font-size: 20px; margin-bottom: 22px; }
+.cp-account-details { margin: 0; }
+.cp-account-details > div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 16px; padding: 15px 0; border-bottom: 1px solid #edf1eb; }
+.cp-account-details dt { color: var(--cp-muted); font-weight: 500; }
+.cp-account-details dd { margin: 0; overflow-wrap: anywhere; }
+.cp-account-badge { display: inline-block; border-radius: 6px; background: #edf5eb; padding: 5px 10px; color: #2a6144; font-size: 12px; }
+.cp-account-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 28px; }
+@media (max-width: 1000px) {
+    .cp-nav { gap: 14px; }
+    .cp-nav-links { gap: 18px; }
+    .cp-auth-intro { padding: 36px 30px; }
+    .cp-auth-card { padding: 36px 30px; }
+}
+@media (max-width: 700px) {
+    .cp-auth-shell { grid-template-columns: minmax(0, 1fr); margin-block: 22px; border-radius: 14px; }
+    .cp-auth-intro { padding: 26px 24px; }
+    .cp-auth-intro h1 { font-size: 30px; margin: 14px 0 12px; }
+    .cp-auth-intro h1 br { display: none; }
+    .cp-auth-intro > p { margin-bottom: 0; max-width: none; font-size: 13px; }
+    .cp-auth-note { display: none; }
+    .cp-auth-intro > a { margin-top: 16px; }
+    .cp-auth-card { padding: 28px 24px; }
+    .cp-auth-card h2 { font-size: 26px; }
+    .cp-account-nav { gap: 8px 13px; }
+    .cp-account-main { margin-block: 28px 42px; }
+    .cp-account-card { padding: 22px; }
+}
+@media (max-width: 480px) {
+    .cp-account-nav { width: 100%; justify-content: flex-start; }
+    .cp-account-link { font-size: 12px; }
+    .cp-account-button { font-size: 12px; }
+    .cp-account-details > div { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .cp-auth-card { padding: 24px 20px; }
+}

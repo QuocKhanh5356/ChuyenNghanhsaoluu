@@ -1,0 +1,63 @@
+{
+  "categories": {
+    "data": [
+      {
+        "id": 3,
+        "name": "ATM",
+        "slug": "atm"
+      },
+      {
+        "id": 10,
+        "name": "Bãi đỗ xe",
+        "slug": "diem-uong-nuoc"
+      },
+      {
+        "id": 4,
+        "name": "Bệnh viện",
+        "slug": "benh-vien"
+      },
+      {
+        "id": 6,
+        "name": "Cho thuê ô tô",
+        "slug": "dich-vu-cong-cong"
+      },
+      {
+        "id": 9,
+        "name": "Hiệu thuốc",
+        "slug": "nha-thuoc"
+      },
+      {
+        "id": 2,
+        "name": "Khách sạn",
+        "slug": "khach-san"
+      },
+      {
+        "id": 5,
+        "name": "Rửa xe ô tô",
+        "slug": "rua-xe-o-to"
+      },
+      {
+        "id": 8,
+        "name": "Trạm sạc",
+        "slug": "tram-sac"
+      },
+      {
+        "id": 1,
+        "name": "Trạm xăng",
+        "slug": "tram-xang"
+      }
+    ]
+  },
+  "errors": [],
+  "counts": {
+    "ATM": 2,
+    "Bãi đỗ xe": 2,
+    "Bệnh viện": 4,
+    "Cho thuê ô tô": 2,
+    "Hiệu thuốc": 3,
+    "Khách sạn": 4,
+    "Rửa xe ô tô": 2,
+    "Trạm sạc": 5,
+    "Trạm xăng": 4
+  }
+}

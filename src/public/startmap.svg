@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <title>StartMap</title>
+  <rect width="128" height="128" rx="28" fill="#147960"/>
+  <defs>
+    <path id="pin" d="M64 16C43 16 27 32 27 52c0 25 24 49 37 61 13-12 37-36 37-61 0-20-16-36-37-36Z"/>
+    <clipPath id="pin-clip"><use href="#pin"/></clipPath>
+  </defs>
+  <use href="#pin" fill="#fff"/>
+  <circle cx="64" cy="50" r="23" fill="#147960"/>
+  <path d="m64 34 4.5 11.5L80 50l-11.5 4.5L64 66l-4.5-11.5L48 50l11.5-4.5L64 34Z" fill="#F4CB67"/>
+  <path d="M78 75C53 79 47 85 62 89c22 6 11 13-5 22" stroke="#147960" stroke-width="8" stroke-linecap="round" clip-path="url(#pin-clip)"/>
+</svg>

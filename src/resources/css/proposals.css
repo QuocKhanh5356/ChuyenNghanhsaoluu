@@ -1,0 +1,19 @@
+.cp-proposals{max-width:1100px}.cp-proposal-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px;color:#647369;font-size:.9rem}.cp-proposal-list{display:grid;gap:16px;margin-bottom:24px}.cp-proposal-list .cp-admin-card{margin:0}.cp-proposal-list h2 a{color:inherit;text-decoration:none}.cp-review-status{display:inline-flex;padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700}.cp-review-pending{background:#fff3d6;color:#7b5410}.cp-review-approved{background:#e1f3e7;color:#17643c}.cp-review-rejected{background:#fde9e5;color:#9c3d2a}.cp-image-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.cp-image-gallery a{display:block;min-width:0}.cp-image-gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px;background:#eef1eb}.cp-review-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.cp-review-tabs a{padding:9px 14px;border:1px solid #d8e1d7;border-radius:999px;text-decoration:none;color:#365646}.cp-review-tabs a.is-active{background:#236449;color:#fff;border-color:#236449}.cp-review-history{padding:14px 0;border-top:1px solid #e2e8df}.cp-review-history p{margin:8px 0 0}.cp-preserve-lines{white-space:pre-line;overflow-wrap:anywhere}.cp-proposal-details p,.cp-proposal-list p,.cp-proposal-list h2{overflow-wrap:anywhere}.cp-admin-field input[type=file]{padding:14px;background:#f7faf6}.cp-account-nav{flex-wrap:wrap}.cp-admin-form [hidden]{display:none!important}@media(max-width:600px){.cp-image-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.cp-image-gallery img{height:130px}.cp-proposals .cp-admin-heading{align-items:flex-start}.cp-proposals .cp-admin-heading h1{font-size:1.7rem}}
+#proposal-form { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:22px; align-items:start; }
+#proposal-form > .cp-admin-card { margin:0; padding:24px; border-color:#cbdfe9; border-radius:16px; background:#fff; box-shadow:0 5px 22px #205b7410; }
+#proposal-form h2 { margin:0 0 20px; padding-bottom:12px; border-bottom:3px solid #f2c94c; font-size:23px; color:#164d6c; }
+#proposal-form .cp-admin-field label { font-size:15px; color:#294d60; }
+#proposal-form .cp-admin-field :is(input,select,textarea) { font-size:16px; border-color:#cbdde7; }
+.cp-proposal-information { grid-column:1; grid-row:1; }
+.cp-proposal-location { grid-column:2; grid-row:1 / span 2; }
+.cp-proposal-photos { grid-column:1; grid-row:2; }
+#proposal-form .cp-admin-map-heading { display:block; margin:0; }
+#proposal-form .cp-admin-map-heading p { font-size:14px; margin-bottom:16px; }
+.cp-proposal-map-tools { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+#proposal-form .cp-admin-btn { min-height:44px; font-size:14px; border-radius:9px; background:#197bab; border-color:#197bab; }
+#proposal-form .cp-admin-btn-light { background:#f5faff; color:#196b91; border-color:#c4ddeb; }
+#proposal-form #admin-place-map { height:370px; border:1px solid #cbdde7; border-radius:12px; }
+#proposal-form .cp-admin-map-status { font-size:14px; line-height:1.6; margin:14px 0; }
+.cp-proposal-save { display:flex; gap:12px; justify-content:flex-end; border-top:1px solid #e1edf2; padding-top:18px; margin-top:18px; }
+.cp-proposal-save .cp-admin-btn { flex:1; }
+@media(max-width:760px) { #proposal-form { grid-template-columns:1fr; gap:16px; } #proposal-form > .cp-admin-card { grid-column:auto; grid-row:auto; padding:18px; } .cp-proposal-information { order:0; } .cp-proposal-photos { order:1; } .cp-proposal-location { order:2; } #proposal-form #admin-place-map { height:300px; } #proposal-form h2 { font-size:21px; } }

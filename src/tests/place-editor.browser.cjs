@@ -1,0 +1,74 @@
+const {chromium} = require(process.env.STARTMAP_PLAYWRIGHT);
+const assert = require('node:assert/strict');
+
+(async () => {
+    const browser = await chromium.launch({headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+    try {
+        const page = await browser.newPage({viewport: {width: 1600, height: 1100}});
+        const errors = [];
+        page.on('pageerror', error => errors.push(error.message));
+        await page.goto('http://127.0.0.1:8080/login');
+        await page.locator('input[name="email"]').fill(process.env.STARTMAP_ADMIN_EMAIL);
+        await page.locator('input[name="password"]').fill(process.env.STARTMAP_ADMIN_PASSWORD);
+        await Promise.all([page.waitForURL(url => !url.pathname.includes('login')), page.locator('button[type="submit"]').click()]);
+        await page.goto('http://127.0.0.1:8080/admin/places');
+        assert.equal(await page.getByRole('link', {name: 'Ảnh', exact: true}).count(), 0);
+        const edit = page.locator('a[href*="/admin/places/"][href$="/edit"]').first();
+        await Promise.all([page.waitForURL('**/edit'), edit.click()]);
+        await page.locator('[data-place-editor]').waitFor();
+        assert.equal(await page.locator('#category_id').isDisabled(), true);
+        assert.equal(await page.locator('textarea[name="description"]').count(), 0);
+        assert.equal(await page.getByRole('heading', {name: 'Ảnh đại diện', exact: true}).count(), 1);
+        assert.equal(await page.getByRole('heading', {name: 'Ảnh bổ sung', exact: true}).count(), 1);
+        const png = await page.evaluate(() => {
+            const canvas = document.createElement('canvas'); canvas.width = 1000; canvas.height = 600;
+            const context = canvas.getContext('2d');
+            context.fillStyle = '#e0b542'; context.fillRect(0, 0, 500, 600);
+            context.fillStyle = '#207ca4'; context.fillRect(500, 0, 500, 600);
+            return canvas.toDataURL('image/png').split(',')[1];
+        });
+        const file = {name: 'test-crop.png', mimeType: 'image/png', buffer: Buffer.from(png, 'base64')};
+        await page.locator('[data-avatar-picker]').setInputFiles(file);
+        const dialog = page.locator('[data-place-crop]');
+        await dialog.waitFor({state: 'visible'});
+        await page.locator('[data-crop-zoom]').fill('1.5');
+        await page.locator('[data-crop-zoom]').dispatchEvent('input');
+        const canvas = dialog.locator('canvas');
+        const before = await canvas.evaluate(el => el.toDataURL());
+        const box = await canvas.boundingBox();
+        await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+        await page.mouse.down(); await page.mouse.move(box.x + box.width / 2 + 60, box.y + box.height / 2, {steps: 8}); await page.mouse.up();
+        assert.notEqual(await canvas.evaluate(el => el.toDataURL()), before);
+        await page.locator('[data-crop-apply]').click();
+        await dialog.waitFor({state: 'hidden'});
+        assert.equal(await page.locator('[data-avatar-file]').evaluate(el => el.files.length), 1);
+        const savedPreview = await page.locator('[data-avatar-file]').evaluate(el => el.files[0].size);
+        assert.ok(savedPreview > 0 && savedPreview < 2 * 1024 * 1024);
+        await page.locator('[data-crop-avatar]').click();
+        await dialog.waitFor({state: 'visible'});
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('[data-avatar-file]').evaluate(el => el.files[0].size), savedPreview);
+        await page.locator('[data-gallery-picker]').setInputFiles(file);
+        await dialog.waitFor({state: 'visible'});
+        await page.locator('[data-crop-apply]').click();
+        await dialog.waitFor({state: 'hidden'});
+        assert.equal(await page.locator('[data-gallery-files]').evaluate(el => el.files.length), 1);
+        const payload = await page.locator('[data-place-editor]').evaluate(el => {
+            const data = new FormData(el);
+            return {category: data.get('category_id'), avatar: data.get('avatar').size, images: data.getAll('images[]').length, description: data.has('description')};
+        });
+        assert.ok(payload.category && payload.avatar > 0);
+        assert.equal(payload.images, 1); assert.equal(payload.description, false);
+        await page.locator('[data-avatar-preview] img').evaluate(el => el.decode());
+        await page.screenshot({path: 'storage/app/place-editor-desktop.png', fullPage: true});
+        await page.setViewportSize({width: 390, height: 844});
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+        await page.screenshot({path: 'storage/app/place-editor-mobile.png', fullPage: true});
+        await page.locator('[data-new-photos]').getByRole('button', {name: 'Bỏ ảnh', exact: true}).click();
+        assert.equal(await page.locator('[data-gallery-files]').evaluate(el => el.files.length), 0);
+        await page.locator('[data-place-back]').first().click();
+        await page.waitForURL('**/admin/places');
+        assert.deepEqual(errors, []);
+        console.log('PASS: locked service, no separate photo action, avatar drag/zoom/cancel, supplementary preview/remove, multipart data, responsive layout and previous-page navigation. No place saved.');
+    } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });

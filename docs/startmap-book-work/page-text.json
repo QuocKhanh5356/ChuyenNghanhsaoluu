@@ -1,0 +1,350 @@
+[
+  {
+    "page": 1,
+    "chars": 338,
+    "start": "TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ \nKHOA CÔNG NGHỆ THÔNG TIN \n \n \n \n \n \nBÁO CÁO ĐỒ ÁN \n \n \nXÂY DỰNG ",
+    "end": "HU VỰC TRÀ VINH \n \nGiáo viên hướng dẫn \n     TS. Thạch Kọng Saoane \nSinh viên thực hiện: \nHọ tên: Trần Quốc Khánh \nMSSV: 110123116 \n \n \n \n \n \n \n \n \n \nVĩnh Long, tháng 11 năm 2026 \n"
+  },
+  {
+    "page": 2,
+    "chars": 347,
+    "start": "TRƯỜNG KỸ THUẬT VÀ CÔNG NGHỆ \nKHOA CÔNG NGHỆ THÔNG TIN \n \n \n \n \n \n \nBÁO CÁO ĐỒ ÁN \n \n \nXÂY DỰN",
+    "end": "TRÀ VINH \n \nGiáo viên hướng dẫn \n     TS. Thạch Kọng Saoane \nSinh viên thực hiện: \n     Họ tên: Trần Quốc Khánh \n     MSSV: 110123116 \n \n \n \n \n \n \n \n \nVĩnh Long, tháng 11 năm 2026\n"
+  },
+  {
+    "page": 3,
+    "chars": 1493,
+    "start": "Trần Quốc Khánh i \n  \nLỜI MỞ ĐẦU \nBáo cáo trình bày quá trình xây dựng StartMap, website tra cứ",
+    "end": "ả kiểm thử được ghi theo lần chạy phục \nvụ báo cáo, không thay thế cho đánh giá nghiệm thu toàn diện. \nVĩnh Long, ngày 16 tháng 11 năm 2026 \nSinh viên thực hiện \nTrần Quốc Khánh \n "
+  },
+  {
+    "page": 4,
+    "chars": 1896,
+    "start": "Trần Quốc Khánh ii \n  \nTÓM TẮT BÁO CÁO \nStartMap là website hỗ trợ tra cứu địa điểm tiện ích cộ",
+    "end": "ưa được khảo sát thực địa toàn bộ; \nsản phẩm hiện phù hợp cho trình diễn và tiếp tục hoàn thiện. \nTừ khóa: StartMap; tiện ích cộng đồng; bản đồ số; Laravel; kiểm duyệt địa điểm. \n "
+  },
+  {
+    "page": 5,
+    "chars": 2620,
+    "start": "Trần Quốc Khánh iii \n  \nMỤC LỤC \nXÂY DỰNG WEBSITE TRA CỨU VÀ ĐÓNG GÓP TIỆN ÍCH CỘNG ĐỒNG \nSTART",
+    "end": "........................................................ 12 \n3.6  Kiến trúc và trình tự xử lý .................................................................................. 14 "
+  },
+  {
+    "page": 6,
+    "chars": 2791,
+    "start": "Trần Quốc Khánh iv \n  \n3.7  Thiết kế cơ sở dữ liệu ............................................",
+    "end": ".................................................................. 42 \n6.3  Kế hoạch hoàn thiện theo thứ tự ưu tiên ............................................................ 43 "
+  },
+  {
+    "page": 7,
+    "chars": 1015,
+    "start": "Trần Quốc Khánh v \n  \n6.4  Hướng phát triển mở rộng ...........................................",
+    "end": ".................................................... 47 \nB.3  Lệnh kiểm tra kết quả ........................................................................................ 48 \n \n "
+  },
+  {
+    "page": 8,
+    "chars": 1797,
+    "start": "Trần Quốc Khánh vi \n  \nDANH MỤC HÌNH \nHình 1  Phân nhóm chức năng theo ba tác nhân ............",
+    "end": "u cầu liên kết đặt lại mật khẩu và thông báo môi trường cục bộ ..... 34 \nHình 17  Cửa sổ kéo cắt phóng to xoay và lưu ảnh đại diện ......................................... 35 \n \n "
+  },
+  {
+    "page": 9,
+    "chars": 2332,
+    "start": "Trần Quốc Khánh vii \n  \nDANH MỤC BẢNG \nBảng 1  Phạm vi thực hiện đề tài .......................",
+    "end": "g khai .......................................................... 45 \nBảng 21  Kịch bản trình diễn sản phẩm với giáo viên .................................................. 47 \n \n "
+  },
+  {
+    "page": 10,
+    "chars": 754,
+    "start": "Trần Quốc Khánh viii \n  \nDANH MỤC TỪ VIẾT TẮT \nTừ viết tắt Diễn giải \nAPI Giao diện lập trình ứ",
+    "end": " đối tượng trong mã nguồn với dữ liệu quan hệ. \nOSM OpenStreetMap, nguồn bản đồ mở. \nSMTP Giao thức gửi thư điện tử. \nUI Giao diện người dùng. \nURL Địa chỉ tài nguyên trên mạng. \n "
+  },
+  {
+    "page": 11,
+    "chars": 2011,
+    "start": "Trần Quốc Khánh 1 \nCHƯƠNG 1  TỔNG QUAN ĐỀ TÀI \n1.1  Lý do chọn đề tài \nKhi cần tìm ATM, trạm xă",
+    "end": " công khai, xóa mềm và khôi phục. Về kỹ thuật, dữ \nliệu cần có khóa và ràng buộc phù hợp, thao tác quan trọng sử dụng giao dịch, còn việc \nphân quyền phải được kiểm tra ở máy chủ. "
+  },
+  {
+    "page": 12,
+    "chars": 1971,
+    "start": "Trần Quốc Khánh 2 \n1.3  Đối tượng và phạm vi nghiên cứu \nBảng 1  Phạm vi thực hiện đề tài \nNội ",
+    "end": "trình diễn. \nKết quả được đánh giá qua khả năng hoàn thành kịch bản sử dụng, trạng thái kiểm \nthử và tính nhất quán của cơ sở dữ liệu. Báo cáo không suy rộng từ việc kiểm thử chức "
+  },
+  {
+    "page": 13,
+    "chars": 605,
+    "start": "Trần Quốc Khánh 3 \nnăng sang kết luận hệ thống đã tối ưu hiệu năng ở quy mô lớn hoặc đã bảo đảm",
+    "end": "háp, kết quả kiểm thử và đánh giá hạn chế. \nChương 6 tổng kết kết quả cùng định hướng hoàn thiện. Phần cuối cung cấp tài liệu \ntham khảo, danh mục dữ liệu và hướng dẫn trình diễn. "
+  },
+  {
+    "page": 14,
+    "chars": 2338,
+    "start": "Trần Quốc Khánh 4 \nCHƯƠNG 2  CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ \n2.1  Tổ chức ứng dụng theo MVC và cá",
+    "end": " thiết kế của \nđồ án, địa điểm tham chiếu danh mục và người gửi; ảnh và nhật ký tham chiếu địa điểm. \nĐiều này giúp hạn chế tình trạng dữ liệu con tồn tại mà không có bản ghi cha. "
+  },
+  {
+    "page": 15,
+    "chars": 2047,
+    "start": "Trần Quốc Khánh 5 \nCác bảng nghiệp vụ dùng InnoDB và bộ ký tự utf8mb4. Dữ liệu tên, địa chỉ và ",
+    "end": "ySQL và phpMyAdmin; Compose quản lý \nứng dụng nhiều container qua một tệp cấu hình [6]. \nPHPUnit Kiểm thử chức năng xác thực, quản trị, tài khoản, địa điểm công khai \nvà đóng góp. "
+  },
+  {
+    "page": 16,
+    "chars": 1103,
+    "start": "Trần Quốc Khánh 6 \nThành phần Vai trò trong đồ án \nphpMyAdmin Quan sát cấu trúc và dữ liệu MySQ",
+    "end": "thư điện tử thật, quản lý bí mật và giám sát khi đưa vào sử \ndụng thực tế. Đánh giá an toàn cần tiếp tục bằng kiểm tra độc lập, không chỉ dựa trên \nviệc một số bộ kiểm thử đã đạt. "
+  },
+  {
+    "page": 17,
+    "chars": 861,
+    "start": "Trần Quốc Khánh 7 \nCHƯƠNG 3  PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG \n3.1  Phân tích tác nhân và nhu cầu",
+    "end": " khi người đang xem là quản trị \nviên; trang quản trị có tuyến và kiểm tra quyền riêng để làm việc với dữ liệu ẩn hoặc \nchờ duyệt. \n \nHình 1  Phân nhóm chức năng theo ba tác nhân \n"
+  },
+  {
+    "page": 18,
+    "chars": 1780,
+    "start": "Trần Quốc Khánh 8 \n3.2  Yêu cầu chức năng \nBảng 3  Danh sách yêu cầu chức năng \nMã Nhóm yêu cầu",
+    "end": " \nquyền đọc. \nHệ thống cần dễ tái tạo trong môi trường phát triển thông qua Docker Compose, \nmigration và các tệp phụ thuộc. Tuy nhiên, hiện chưa có số đo tải đồng thời, thời gian "
+  },
+  {
+    "page": 19,
+    "chars": 1484,
+    "start": "Trần Quốc Khánh 9 \nphản hồi ở quy mô lớn hoặc tỷ lệ sẵn sàng. Vì vậy, các chỉ tiêu hiệu năng nà",
+    "end": "m không còn công khai: \nkhông cho lưu mới hoặc không hiển thị trong danh sách công khai đã lưu. \nKết quả Danh sách lưu thuộc riêng người dùng; thao tác lặp không tạo dòng trùng. \n "
+  },
+  {
+    "page": 20,
+    "chars": 1461,
+    "start": "Trần Quốc Khánh 10 \n3.4.3  Gửi đóng góp mới \nThành phần Đặc tả \nTác nhân Thành viên đang hoạt đ",
+    "end": "gười duyệt, thời điểm, quyết định và lý do; dữ liệu công khai chỉ thay \nđổi khi đủ điều kiện. \n \n3.4.5  Quản lý địa điểm \nThành phần Đặc tả \nTác nhân Quản trị viên đang hoạt động. "
+  },
+  {
+    "page": 21,
+    "chars": 1356,
+    "start": "Trần Quốc Khánh 11 \nThành phần Đặc tả \nĐiều kiện trước Truy cập được nhóm tuyến quản trị. \nLuồn",
+    "end": "khẩu \nThành phần Đặc tả \nTác nhân Chủ tài khoản đang hoạt động và chưa đăng nhập. \nĐiều kiện trước Có địa chỉ email của tài khoản; để nhận thư thật cần cấu hình hệ thống gửi \nthư. "
+  },
+  {
+    "page": 22,
+    "chars": 1751,
+    "start": "Trần Quốc Khánh 12 \nThành phần Đặc tả \nLuồng chính 1. Gửi yêu cầu quên mật khẩu. \n2. Hệ thống t",
+    "end": "px mỗi chiều; chuẩn \nhóa thành PNG 512 × 512. \nKhóa tài khoản Không tự khóa bản thân và không làm mất quản trị viên hoạt động cuối \ncùng; thay đổi làm mất hiệu lực các phiên cũ. \n "
+  },
+  {
+    "page": 23,
+    "chars": 692,
+    "start": "Trần Quốc Khánh 13 \n \nHình 2  Luồng xét duyệt và điều kiện công khai địa điểm \nTrạng thái duyệt",
+    "end": "không nên hiểu rằng \nmọi đề xuất ngoài khu vực đã bị chặn ngay lúc gửi. Trong bước xét duyệt, quản trị viên \ncần kiểm tra tọa độ thực tế và điều chỉnh các thông tin chưa phù hợp. \n"
+  },
+  {
+    "page": 24,
+    "chars": 871,
+    "start": "Trần Quốc Khánh 14 \n3.6  Kiến trúc và trình tự xử lý \n \nHình 3  Các lớp xử lý và thành phần tri",
+    "end": " tools khi cần. Các lớp phía \nmáy chủ hiện dùng chung vòng đời ứng dụng Laravel; việc tách container cơ sở dữ liệu \nkhông đồng nghĩa mọi lớp nghiệp vụ đã được triển khai độc lập. \n"
+  },
+  {
+    "page": 25,
+    "chars": 1230,
+    "start": "Trần Quốc Khánh 15 \n \nHình 4  Trình tự từ thao tác tìm kiếm tới danh sách và ghim \nAPI danh sác",
+    "end": "g dùng \ntiếng Việt không dấu để dễ theo dõi trên phpMyAdmin. Các cột giữ tên kỹ thuật theo \nmã nguồn Laravel; dữ liệu nội dung như tên địa điểm, địa chỉ và mô tả tiếp tục có dấu. \n"
+  },
+  {
+    "page": 26,
+    "chars": 832,
+    "start": "Trần Quốc Khánh 16 \nMô hình chia dữ liệu thành các thực thể độc lập để giảm lặp. Tên loại tiện ",
+    "end": "R(255) Tên hiển thị. \nemail VARCHAR(255), UNIQUE Địa chỉ đăng nhập; được chuẩn hóa \nkhi tiếp nhận yêu cầu. \npassword VARCHAR(255) Giá trị băm mật khẩu; không lưu mật \nkhẩu thuần. \n"
+  },
+  {
+    "page": 27,
+    "chars": 1464,
+    "start": "Trần Quốc Khánh 17 \nTrường Kiểu và ràng buộc Ý nghĩa \nrole ENUM user hoặc admin Vai trò trong h",
+    "end": "ng hoặc nhóm Kiểu và ràng buộc Vai trò \nid BIGINT UNSIGNED, PK Định danh địa điểm. \ncategory_id FK tới loai_tien_ich.id Loại tiện ích; xóa danh mục bị hạn \nchế khi còn tham chiếu. "
+  },
+  {
+    "page": 28,
+    "chars": 1288,
+    "start": "Trần Quốc Khánh 18 \nTrường hoặc nhóm Kiểu và ràng buộc Vai trò \nsubmitted_by FK tới nguoi_dung.",
+    "end": "t ký duyệt \nBảng 8  Thiết kế bảng ảnh và nhật ký kiểm duyệt \nBảng Trường Thiết kế \nanh_dia_diem id; place_id Khóa chính; khóa ngoại tới dia_diem, hạn \nchế xóa bản ghi cha còn ảnh. "
+  },
+  {
+    "page": 29,
+    "chars": 1590,
+    "start": "Trần Quốc Khánh 19 \nBảng Trường Thiết kế \nanh_dia_diem path; mime_type Đường dẫn không trùng; l",
+    "end": "_nhap sessions Lưu phiên, tài khoản liên quan, \npayload và thời gian hoạt động. \nma_dat_lai_mat_khau password_reset_tokens Lưu token đặt lại mật khẩu ở dạng \nbăm và thời điểm tạo. "
+  },
+  {
+    "page": 30,
+    "chars": 1618,
+    "start": "Trần Quốc Khánh 20 \nTên bảng kỹ thuật Tên tương ứng của \nLaravel \nMục đích \nbo_nho_dem cache Lư",
+    "end": "; slug; path; \nplace_id/sort_order; \nsource_provider/source_id; \nkhóa ghép đã lưu. \nChặn các kiểu trùng đã xác định; không tự \nbảo đảm hai nguồn khác nhau không mô tả \ncùng cơ sở. "
+  },
+  {
+    "page": 31,
+    "chars": 1893,
+    "start": "Trần Quốc Khánh 21 \nThành phần Biện pháp đang có Tác dụng và giới hạn \nDữ liệu hợp lệ CHECK kin",
+    "end": "góp, trạng thái đã duyệt, \nchờ duyệt và từ chối được thể hiện bằng nhãn riêng; phần hướng dẫn bên phải đã được \nbỏ để dành diện tích cho danh sách và bộ lọc theo yêu cầu thiết kế. "
+  },
+  {
+    "page": 32,
+    "chars": 1709,
+    "start": "Trần Quốc Khánh 22 \nCHƯƠNG 4  XÂY DỰNG VÀ TRIỂN KHAI STARTMAP \n4.1  Môi trường triển khai và tổ",
+    "end": "Thay đổi cấu trúc theo phiên bản và dữ liệu khởi tạo hoặc \nchuẩn hóa để nhập. \ntests/Feature Các nhóm kiểm thử chức năng; dùng fixture và SQLite tạm \nthay vì dữ liệu trình diễn. \n "
+  },
+  {
+    "page": 33,
+    "chars": 1514,
+    "start": "Trần Quốc Khánh 23 \n4.2  Thu thập dữ liệu và lớp ranh giới \nTệp tra -vinh-wards-boundaries.json",
+    "end": "ặp \nsource_provider và source_id cùng kiểm tra trùng gần vị trí giúp hạn chế nhập lặp. Dữ \nliệu được ghi trong giao dịch với tài khoản quản trị viên và thông tin nhật ký phù hợp. \n"
+  },
+  {
+    "page": 34,
+    "chars": 1345,
+    "start": "Trần Quốc Khánh 24 \nTại thời điểm lập báo cáo, dữ liệu thực tế có 29 địa điểm chưa xóa, 28 địa ",
+    "end": "ch. Ranh giới \nphường có màu riêng và chú giải. Khung viền đen của thao tác focus trước đây đã được \nloại khỏi lớp hiển thị để tránh gây cảm giác có thêm một đường bao hành chính. "
+  },
+  {
+    "page": 35,
+    "chars": 1392,
+    "start": "Trần Quốc Khánh 25 \n \nHình 7  Trang Khám phá với bộ lọc ATM và hai điểm công khai \nNgười dùng c",
+    "end": "tích. \nKhi tài khoản chưa có địa điểm đã lưu, trang hiển thị trạng thái rỗng với hướng dẫn \nquay lại Khám phá. Ảnh minh họa dưới đây là trạng thái thật của tài khoản dùng để chụp \n"
+  },
+  {
+    "page": 36,
+    "chars": 1277,
+    "start": "Trần Quốc Khánh 26 \nbáo cáo, không phải lỗi tải dữ liệu. Chức năng ghi và bỏ lưu được xử lý bằn",
+    "end": "à lý do từ chối. Bộ lọc được giữ khi \nchuyển trang. Các khối hướng dẫn và mẹo ở cột phải đã được bỏ theo thiết kế điều chỉnh, \ntập trung diện tích cho công việc quản lý đóng góp. \n"
+  },
+  {
+    "page": 37,
+    "chars": 431,
+    "start": "Trần Quốc Khánh 27 \n \nHình 9  Phần đầu trang Đóng góp của tài khoản quản trị dùng để minh họa \n",
+    "end": "h chụp không \nđược diễn giải thành số người dùng bên ngoài đã tham gia đóng góp. Bản ghi đã duyệt \ncũng chưa đồng nghĩa được công khai nếu không thỏa các điều kiện hiển thị khác. \n"
+  },
+  {
+    "page": 38,
+    "chars": 1143,
+    "start": "Trần Quốc Khánh 28 \n \nHình 10  Biểu mẫu gửi đóng góp với thông tin, tọa độ và ảnh \nBiểu mẫu gửi",
+    "end": "điểm đang quản lý, điểm công khai, loại tiện ích và thùng \nrác. Những chỉ số này hỗ trợ kiểm tra trạng thái dữ liệu, không phải bảng thống kê truy \ncập người dùng hoặc doanh thu. \n"
+  },
+  {
+    "page": 39,
+    "chars": 375,
+    "start": "Trần Quốc Khánh 29 \nTrang quản lý địa điểm cho phép tìm theo tên hoặc địa chỉ, lọc loại và trạn",
+    "end": "mang mã revision để phát hiện biểu mẫu cũ. Cách này giảm nguy cơ một quản trị \nviên ghi đè dữ liệu mới được thay đổi từ cửa sổ khác. \n \nHình 11  Trang tổng quan quản trị StartMap \n"
+  },
+  {
+    "page": 40,
+    "chars": 1411,
+    "start": "Trần Quốc Khánh 30 \n \nHình 12  Danh sách quản lý địa điểm và các điều kiện lọc \nĐịa điểm do quả",
+    "end": "iểm tra revision \nvà trạng thái pending, sau đó cập nhật thông tin xét duyệt và tạo nhật ký trong cùng một \ngiao dịch. Các đề xuất đã xử lý không được duyệt lặp bằng biểu mẫu cũ. \n"
+  },
+  {
+    "page": 41,
+    "chars": 1306,
+    "start": "Trần Quốc Khánh 31 \n \nHình 13  Giao diện quản lý loại tiện ích \n4.6.3  Trạng thái tài khoản \nPh",
+    "end": "ỉnh giao diện. \nĐăng ký yêu cầu tên, email hợp lệ, mật khẩu ít nhất tám ký tự và xác nhận trùng \nnhau. Mật khẩu chỉ gồm số được chấp nhận; không có quy tắc bắt buộc phải chứa chữ \n"
+  },
+  {
+    "page": 42,
+    "chars": 297,
+    "start": "Trần Quốc Khánh 32 \ncái. Hệ thống vẫn có giới hạn kỹ thuật về độ dài theo byte của cơ chế băm v",
+    "end": "hợp lệ. Vai trò tài khoản tạo từ đăng ký luôn là người dùng thông thường. \n \nHình 14  Giao diện đăng nhập hiện tại của StartMap \n \nHình 15  Giao diện đăng ký và xác nhận mật khẩu \n"
+  },
+  {
+    "page": 43,
+    "chars": 1368,
+    "start": "Trần Quốc Khánh 33 \nKhi đăng nhập thành công, phiên được tái tạo để hạn chế việc sử dụng lại mã",
+    "end": "n và tiêu thụ token. Liên kết sai, \nhết hạn, đã dùng hoặc không đúng email sẽ không đổi được mật khẩu. Cấu hình hiện tại \nđặt thời hạn token 60 phút và khoảng chờ tạo lại 60 giây. "
+  },
+  {
+    "page": 44,
+    "chars": 1427,
+    "start": "Trần Quốc Khánh 34 \n \nHình 16  Trang yêu cầu liên kết đặt lại mật khẩu và thông báo môi trường ",
+    "end": " hủy và lưu. Phần xem trước dùng \ncanvas vuông 512 px và mặt nạ tròn phù hợp với avatar trên giao diện. Chỉ khi người \ndùng nhấn lưu, trình duyệt mới xuất ảnh và gửi đến máy chủ. \n"
+  },
+  {
+    "page": 45,
+    "chars": 1142,
+    "start": "Trần Quốc Khánh 35 \n \nHình 17  Cửa sổ kéo cắt phóng to xoay và lưu ảnh đại diện \nMáy chủ kiểm t",
+    "end": "và phân \ntrang. \nGET /api/places/{id} Đọc chi tiết điểm đáp ứng điều kiện công khai. \nPOST /register và /login Tạo tài khoản hoặc xác thực; dành cho khách, có \ngiới hạn tần suất. \n"
+  },
+  {
+    "page": 46,
+    "chars": 860,
+    "start": "Trần Quốc Khánh 36 \nPhương thức và đường dẫn Mục đích và quyền \nPOST /forgot-password Yêu cầu l",
+    "end": "estore Khôi phục địa điểm xóa mềm ở chế độ ẩn. \nPATCH /admin/accounts/{id} Khóa hoặc mở khóa tài khoản; có các điều kiện \nbảo vệ. \nPOST /logout Đăng xuất khỏi phiên đã xác thực. \n "
+  },
+  {
+    "page": 47,
+    "chars": 1797,
+    "start": "Trần Quốc Khánh 37 \nCHƯƠNG 5  KIỂM THỬ VÀ ĐÁNH GIÁ KẾT QUẢ \n5.1  Mục tiêu và môi trường kiểm th",
+    "end": "r_admins trong \nAdminManagementTest. Bài kiểm thử vẫn yêu cầu chuỗi “Quản lý tất cả địa điểm”, \ntrong khi giao diện mới hiển thị “Quản lý địa điểm”. Kết quả quan sát cho thấy điểm "
+  },
+  {
+    "page": 48,
+    "chars": 1974,
+    "start": "Trần Quốc Khánh 38 \nkhông khớp ở nội dung văn bản của giao diện. Cần cập nhật bài kiểm thử theo",
+    "end": " \nhóa phiên cũ; nhóm Accounts đạt. \nKT10 Nhập dữ liệu bản đồ Chạy thử, kiểm tra toàn bộ lô, trùng nguồn và tránh sửa \nbản ghi đã điều chỉnh; ImportMapPlacesTest thuộc nhóm \nAdmin. "
+  },
+  {
+    "page": 49,
+    "chars": 1949,
+    "start": "Trần Quốc Khánh 39 \nMã Tình huống tiêu biểu Kết quả cần bảo đảm và bằng chứng \nKT11 Đã lưu Lưu ",
+    "end": "g góp, gửi \nđịa điểm, tổng quan quản trị, quản lý địa điểm, danh mục, kiểm duyệt và Tài khoản được \nmở bằng Chrome để lấy ảnh báo cáo. Kịch bản chụp bổ sung thao tác chọn loại ATM "
+  },
+  {
+    "page": 50,
+    "chars": 1965,
+    "start": "Trần Quốc Khánh 40 \nvà mở công cụ cắt ảnh đại diện; không lưu ảnh, gửi đề xuất hay chỉnh sửa đị",
+    "end": " mật khẩu \nhiện tại, kiểm thử và cập nhật \nphiên. \nQuản trị Có danh mục, địa điểm, duyệt, \nthùng rác và khóa tài khoản. \nCập nhật bài kiểm thử còn kỳ \nvọng văn bản cũ và chạy lại. "
+  },
+  {
+    "page": 51,
+    "chars": 1304,
+    "start": "Trần Quốc Khánh 41 \nHạng mục Hiện trạng Cần tiếp tục \nDữ liệu và CSDL Có bộ dữ liệu tham khảo, ",
+    "end": "vi đồng thời và kiểm tra không gian của MySQL. Cần bổ sung \nkịch bản tích hợp MySQL trên môi trường riêng, kiểm tra SMTP thật và đánh giá an \ntoàn trước khi đưa vào dùng rộng rãi. "
+  },
+  {
+    "page": 52,
+    "chars": 2246,
+    "start": "Trần Quốc Khánh 42 \nCHƯƠNG 6  KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN \n6.1  Kết quả đạt được \nĐến ngày 16/",
+    "end": "n. \nViệc ghi rõ các nội dung này giúp phân biệt phần đã triển khai với phần dự kiến, đồng \nthời xác định công việc cần làm trước buổi trình diễn và giai đoạn hoàn thiện tiếp theo. "
+  },
+  {
+    "page": 53,
+    "chars": 1768,
+    "start": "Trần Quốc Khánh 43 \n6.3  Kế hoạch hoàn thiện theo thứ tự ưu tiên \nBảng 19  Thứ tự ưu tiên cho g",
+    "end": "ặc \nphục vụ nhiều hệ thống, có thể nghiên cứu tách API và lớp nghiệp vụ thành thành phần \ntriển khai độc lập, dựa trên nhu cầu thực tế thay vì chỉ thay đổi cách đặt tên kiến trúc. "
+  },
+  {
+    "page": 54,
+    "chars": 1220,
+    "start": "Trần Quốc Khánh 44 \nTÀI LIỆU THAM KHẢO \nCác tài liệu trực tuyến dưới đây được đối chiếu ngày 16",
+    "end": " Truy cập ngày 16/11/2026. \n[9] Đồ án StartMap. Mã nguồn, migration, tuyến, kiểm thử và bộ dữ liệu tra-vinh-places-\n20261116.json tại ngày lập báo cáo. Tài liệu nội bộ của đề tài. "
+  },
+  {
+    "page": 55,
+    "chars": 1280,
+    "start": "Trần Quốc Khánh 45 \nPHỤ LỤC A  DỮ LIỆU VÀ CÁCH TRUY VẾT \nA.1  Danh sách địa điểm công khai tại ",
+    "end": " Agribank - Chi nhánh số 2 Trà Vinh ATM \n16 Cho thuê xe du lịch Ngọc Anh Cho thuê ô tô \n17 Thuê xe du lịch, ô tô tự lái Trà Vinh Cho thuê ô tô \n18 Tiệm rửa xe ô tô 87A Rửa xe ô tô "
+  },
+  {
+    "page": 56,
+    "chars": 1498,
+    "start": "Trần Quốc Khánh 46 \nSTT Tên địa điểm Loại tiện ích \n19 Nhà thuốc FPT Long Châu - Điện Biên Phủ ",
+    "end": "báo cáo. \nKhách sạn Thanh Trà trên OpenStreetMap \nĐiểm trạm sạc tại Vincom Plaza Trà Vinh \nDanh bạ hiệu thuốc FPT Long Châu \nDanh bạ dịch vụ thuê ô tô \nTham chiếu danh bạ Ngọc Anh "
+  },
+  {
+    "page": 57,
+    "chars": 1885,
+    "start": "Trần Quốc Khánh 47 \nPHỤ LỤC B  HƯỚNG DẪN CHẠY VÀ TRÌNH DIỄN \nB.1  Khởi động và kiểm tra môi trư",
+    "end": "từ chối và nhật ký; thay \nđổi công khai có điều kiện. \n7 Mở Tài khoản và chọn một ảnh thử. Kéo, phóng, xoay, hủy hoặc lưu; nêu rõ hai \nvùng đổi email/mật khẩu còn đang hoàn thiện. "
+  },
+  {
+    "page": 58,
+    "chars": 1467,
+    "start": "Trần Quốc Khánh 48 \nBước Thao tác Điểm cần trình bày \n8 Mở Quên mật khẩu và trình bày luồng \nto",
+    "end": "QLite tạm của dự án; không thay bằng thao tác migrate:fresh trên cơ sở dữ \nliệu trình diễn. Kết quả kiểm thử có thể thay đổi khi sửa mã nguồn, nên cần chạy lại \ntrước buổi bảo vệ. "
+  }
+]
